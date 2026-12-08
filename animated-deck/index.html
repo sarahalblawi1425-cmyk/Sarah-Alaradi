@@ -1,40 +1,40 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl">
+<html lang="en" dir="ltr">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>قالب العرض البحري</title>
-<meta name="claude:search" content="قالب عرض تقديمي متحرك بطابع بحري: سفينة حاويات تبحر بين الشرائح، وحاويات ترتفع من السفينة وتتحول إلى بطاقات المحتوى، ورادار يدور وأمواج تتحرك. تتنقل بين الشرائح بالأسهم أو اللمس، وفيه وضع تعديل لكتابة النصوص مباشرة. يشبه انتقال Morph في PowerPoint أو عروض Keynote السينمائية.">
+<title>Maritime Deck Template</title>
+<meta name="claude:search" content="An animated maritime presentation template: a container ship sails between slides while its containers lift off and become the content cards, over a turning radar and moving waves. Move with arrow keys or swipes, and type your own text in edit mode. Similar to PowerPoint Morph or cinematic Keynote decks.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
 <style>
 /* VOICE  occasion: a student's research talk, calm and cinematic, light sea
    IDEA   a container ship's voyage: the ship is the camera's subject, its containers lift off and become the slides' cards
    PICTURE one persistent stage (ship, containers, radar, waves) that morphs between slides like PowerPoint Morph
-   COLOUR white-to-sea sky, deep navy ink #0B2545, ocean #1B6CA8, sea #3A9BD5, sand #D99A3A accent
-   TYPE   Tajawal 800 titles, Tajawal 400/500 text
-   LAYOUT fixed 1600x900 stage scaled to the screen; RTL text on the right, ship and radar move around it */
-:root{color-scheme:light;--ink:#0B2545;--ocean:#1B6CA8;--sea:#3A9BD5;--sky:#E4F0FA;--pale:#CFE3F3;--sand:#D99A3A;--grey:#4E6073;--mute:#8A9CAE;--ease:cubic-bezier(.72,0,.18,1)}
+   COLOUR white-to-sea sky, deep navy ink #0B2545, ocean #145A93, sea #2C82BD, sand #D99A3A accent
+   TYPE   Manrope 800 titles, Manrope 400/500 text
+   LAYOUT fixed 1600x900 stage scaled to the screen; LTR text on the left, ship sails left to right around it */
+:root{color-scheme:light;--ink:#0B2545;--ocean:#145A93;--sea:#2C82BD;--sky:#DDEBF7;--pale:#C2D9EE;--sand:#D99A3A;--grey:#4E6073;--mute:#8A9CAE;--ease:cubic-bezier(.72,0,.18,1)}
 *{box-sizing:border-box;min-width:0}
 html,body{height:100%;margin:0}
-body{background:#eaf3fb;color:var(--ink);font:16px/1.5 Tajawal,"Segoe UI",Tahoma,sans-serif;overflow:hidden;-webkit-font-smoothing:antialiased}
-#view{position:fixed;inset:0;background:linear-gradient(#ffffff,#e3f0fa 70%,#d3e7f6);overflow:hidden}
-#stage{position:absolute;left:50%;top:50%;width:1600px;height:900px;transform-origin:50% 50%;overflow:hidden;background:linear-gradient(#ffffff 0%,#f2f8fd 55%,#e2eff9 100%)}
-.grid{position:absolute;inset:0;background-image:linear-gradient(90deg,rgba(27,108,168,.07) 1px,transparent 1px),linear-gradient(rgba(27,108,168,.07) 1px,transparent 1px);background-size:160px 160px;mask-image:linear-gradient(#000,transparent 85%)}
+body{background:#e2eef9;color:var(--ink);font:16px/1.5 Manrope,"Segoe UI",Arial,sans-serif;overflow:hidden;-webkit-font-smoothing:antialiased}
+#view{position:fixed;inset:0;background:linear-gradient(#ffffff,#d9e9f6 70%,#c6dff2);overflow:hidden}
+#stage{position:absolute;left:50%;top:50%;width:1600px;height:900px;transform-origin:50% 50%;overflow:hidden;background:linear-gradient(#ffffff 0%,#ecf4fb 55%,#d6e8f6 100%)}
+.grid{position:absolute;inset:0;background-image:linear-gradient(90deg,rgba(20,90,147,.08) 1px,transparent 1px),linear-gradient(rgba(20,90,147,.08) 1px,transparent 1px);background-size:160px 160px;mask-image:linear-gradient(#000,transparent 85%)}
 .act{position:absolute;transition:left 1.25s var(--ease),top 1.25s var(--ease),width 1.25s var(--ease),height 1.25s var(--ease),opacity .9s ease,transform 1.25s var(--ease),border-radius 1.25s var(--ease),background-color 1s ease,box-shadow 1s ease}
 #radar{z-index:1}
 #radar svg{width:100%;height:100%;display:block;overflow:visible}
 .sweep{transform-origin:0 0;animation:spin 7s linear infinite}
 @keyframes spin{to{transform:rotate(360deg)}}
 #ship{z-index:2}
-#ship svg{width:100%;display:block}
+#ship svg{width:100%;display:block;transform:scaleX(-1)}
 .ctr{z-index:3;border-radius:3px;background:var(--c);transition-delay:calc(var(--i)*90ms)}
 .ctr::before{content:"";position:absolute;inset:0;border-radius:inherit;background:repeating-linear-gradient(90deg,rgba(255,255,255,.22) 0 2px,transparent 2px 10px);transition:opacity .9s ease}
 .ctr::after{content:"";position:absolute;inset:0;border-radius:inherit;border:1px solid rgba(11,37,69,.18)}
 .ctr.card{background:rgba(255,255,255,.9);border-radius:26px;box-shadow:0 30px 60px -30px rgba(11,37,69,.35)}
 .ctr.card::before{opacity:0}
 .ctr.card::after{border-color:#cfe0ee}
-.ctr.dark{background:var(--ocean);box-shadow:0 30px 60px -28px rgba(27,108,168,.6)}
+.ctr.dark{background:var(--ocean);box-shadow:0 30px 60px -28px rgba(20,90,147,.6)}
 .ctr.dark::after{border-color:transparent}
 .ctr.bar{border-radius:6px 6px 2px 2px}
 .ctr.gone{opacity:0;transform:scale(.6)}
@@ -45,35 +45,35 @@ body{background:#eaf3fb;color:var(--ink);font:16px/1.5 Tajawal,"Segoe UI",Tahoma
 .slide{position:absolute;inset:0;z-index:5;pointer-events:none;visibility:hidden}
 .slide.on,.slide.out{visibility:visible}
 .slide.on{pointer-events:auto}
-.a{opacity:0;transform:translateX(70px);transition:opacity .7s ease,transform .9s var(--ease)}
+.a{opacity:0;transform:translateX(-70px);transition:opacity .7s ease,transform .9s var(--ease)}
 .slide.on .a{opacity:1;transform:none;transition-delay:calc(var(--d,0)*1ms + 650ms)}
-.slide.out .a{opacity:0;transform:translateX(-80px);transition:opacity .45s ease,transform .6s var(--ease);transition-delay:0ms}
-.t{position:absolute;right:100px;top:64px;width:1200px;margin:0;font-weight:800;font-size:58px;line-height:1.08;letter-spacing:-.01em;color:var(--ink);text-wrap:balance}
+.slide.out .a{opacity:0;transform:translateX(80px);transition:opacity .45s ease,transform .6s var(--ease);transition-delay:0ms}
+.t{position:absolute;left:100px;top:64px;width:1200px;margin:0;font-weight:800;font-size:58px;line-height:1.08;letter-spacing:-.01em;color:var(--ink);text-wrap:balance}
 .t::after{content:"";display:block;width:90px;height:5px;margin-top:16px;border-radius:3px;background:var(--ocean);margin-inline-start:0}
-.lead{position:absolute;right:100px;top:190px;width:1100px;margin:0;font-size:26px;color:var(--grey)}
+.lead{position:absolute;left:100px;top:190px;width:1100px;margin:0;font-size:26px;color:var(--grey)}
 .box{position:absolute;padding:34px 36px;display:flex;flex-direction:column;gap:12px}
 .box h3{margin:0;font-size:32px;font-weight:800;line-height:1.15}
 .box p{margin:0;font-size:22px;line-height:1.5;color:var(--grey)}
 .ico{width:74px;height:74px;border-radius:50%;background:var(--sky);display:grid;place-items:center;margin-bottom:8px}
 .ico svg{width:40px;height:40px;stroke:var(--ocean);fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
-.num{font-size:84px;font-weight:800;line-height:1;color:var(--ocean);direction:ltr;text-align:right}
+.num{font-size:84px;font-weight:800;line-height:1;color:var(--ocean)}
 .rule{width:60px;height:4px;border-radius:2px;background:var(--sand)}
 .inv h3,.inv .num{color:#fff}.inv p{color:#dcebf7}
 .list{list-style:none;margin:0;padding:0;display:grid;gap:18px}
 .list li{display:flex;gap:16px;align-items:flex-start;font-size:26px;line-height:1.45}
 .list li svg{flex:none;width:30px;height:30px;margin-top:6px;stroke:var(--ocean);fill:none;stroke-width:2.4;stroke-linecap:round}
 .list.sm li{font-size:22px}
-.cover h1{position:absolute;right:100px;top:200px;width:760px;margin:0;font-size:120px;font-weight:800;line-height:1;letter-spacing:-.02em}
-.cover .sub{position:absolute;right:100px;top:350px;width:760px;margin:0;font-size:36px;color:var(--ocean);font-weight:500}
-.cover .meta{position:absolute;right:100px;top:440px;width:760px;margin:0;font-size:24px;color:var(--grey)}
-.badge{position:absolute;right:100px;top:90px;width:84px;height:84px;border-radius:50%;background:var(--ocean);display:grid;place-items:center}
+.cover h1{position:absolute;left:100px;top:200px;width:760px;margin:0;font-size:112px;font-weight:800;line-height:1;letter-spacing:-.035em}
+.cover .sub{position:absolute;left:100px;top:340px;width:820px;margin:0;font-size:36px;color:var(--ocean);font-weight:500}
+.cover .meta{position:absolute;left:100px;top:470px;width:760px;margin:0;font-size:24px;color:var(--grey)}
+.badge{position:absolute;left:100px;top:90px;width:84px;height:84px;border-radius:50%;background:var(--ocean);display:grid;place-items:center}
 .badge svg{width:46px;height:46px;stroke:#fff;fill:none;stroke-width:2.4;stroke-linecap:round}
 .route{position:absolute;left:115px;right:115px;top:318px;height:0;border-top:3px dashed var(--sea)}
 .stop{position:absolute;top:296px;width:46px;height:46px;border-radius:50%;background:var(--ocean);border:4px solid #fff;color:#fff;font-weight:800;font-size:20px;display:grid;place-items:center;box-shadow:0 6px 16px -6px rgba(11,37,69,.5)}
 .stop.first{background:var(--sand)}
 .val{position:absolute;width:140px;text-align:center;font-size:30px;font-weight:800;color:var(--ink)}
 .cat{position:absolute;width:140px;text-align:center;font-size:22px;color:var(--grey);top:760px}
-.axis{position:absolute;left:110px;width:900px;top:748px;height:2px;background:var(--pale)}
+.axis{position:absolute;left:590px;width:900px;top:748px;height:2px;background:var(--pale)}
 .panel{position:absolute;background:var(--sky);border-radius:26px;padding:40px}
 .panel h3{margin:0 0 14px;font-size:32px;color:var(--ocean)}
 .panel p{margin:0;font-size:23px;line-height:1.6}
@@ -87,13 +87,13 @@ body{background:#eaf3fb;color:var(--ink);font:16px/1.5 Tajawal,"Segoe UI",Tahoma
 .slide.on .drop{transform:translate(-30px,130px);opacity:1}
 .drop svg{width:100%;height:100%;stroke:var(--ink);fill:none;stroke-width:2.4;stroke-linecap:round}
 /* UI */
-#ui{position:fixed;left:0;right:0;bottom:0;z-index:20;display:flex;align-items:center;gap:10px;padding:10px max(16px,env(safe-area-inset-left,0px));direction:rtl;pointer-events:none}
+#ui{position:fixed;left:0;right:0;bottom:0;z-index:20;display:flex;align-items:center;gap:10px;padding:10px max(16px,env(safe-area-inset-left,0px));direction:ltr;pointer-events:none}
 #ui>*{pointer-events:auto}
-#ui button{height:44px;min-width:44px;padding:0 14px;border-radius:22px;border:1px solid #cfe0ee;background:rgba(255,255,255,.92);color:var(--ink);font:500 15px Tajawal,sans-serif;cursor:pointer}
+#ui button{height:44px;min-width:44px;padding:0 14px;border-radius:22px;border:1px solid #cfe0ee;background:rgba(255,255,255,.92);color:var(--ink);font:500 15px Manrope,sans-serif;cursor:pointer}
 #ui button:hover{border-color:var(--ocean)}
 #ui button:focus-visible{outline:3px solid var(--sea);outline-offset:2px}
 #ui button[aria-pressed=true]{background:var(--ocean);color:#fff;border-color:var(--ocean)}
-#count{font:700 15px Tajawal,sans-serif;color:var(--ocean);background:rgba(255,255,255,.92);padding:10px 14px;border-radius:22px;border:1px solid #cfe0ee;font-variant-numeric:tabular-nums}
+#count{font:700 15px Manrope,sans-serif;color:var(--ocean);background:rgba(255,255,255,.92);padding:10px 14px;border-radius:22px;border:1px solid #cfe0ee;font-variant-numeric:tabular-nums}
 #bar{flex:1;height:4px;border-radius:2px;background:rgba(27,108,168,.15);overflow:hidden}
 #bar i{display:block;height:100%;width:0;background:var(--ocean);margin-inline-start:0;transition:width .8s var(--ease)}
 #note{position:fixed;top:12px;left:50%;transform:translateX(-50%);z-index:21;background:var(--ink);color:#fff;padding:8px 16px;border-radius:20px;font-size:14px;opacity:0;transition:opacity .4s;pointer-events:none}
@@ -109,121 +109,122 @@ body.edit [data-e]:focus{outline-color:var(--sand);background:rgba(255,255,255,.
 <div id="view"><div id="stage">
   <div class="grid"></div>
   <div id="radar" class="act"><svg viewBox="-100 -100 200 200" aria-hidden="true">
-    <defs><linearGradient id="sg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1B6CA8" stop-opacity="0"/><stop offset="1" stop-color="#1B6CA8" stop-opacity=".32"/></linearGradient></defs>
-    <g fill="none" stroke="#1B6CA8" stroke-opacity=".28" stroke-width=".5"><circle r="96"/><circle r="72"/><circle r="48"/><circle r="24"/><path d="M-100 0H100M0-100V100M-68-68 68 68M-68 68 68-68" stroke-opacity=".14"/></g>
-    <g id="ticks" stroke="#1B6CA8" stroke-opacity=".3" stroke-width=".5"></g>
-    <g class="sweep"><path d="M0 0L96 0A96 96 0 0 0 67.9-67.9Z" fill="url(#sg)" transform="rotate(45)"/><path d="M0 0L96 0" stroke="#1B6CA8" stroke-opacity=".6" stroke-width=".8" transform="rotate(45)"/></g>
+    <defs><linearGradient id="sg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#145A93" stop-opacity="0"/><stop offset="1" stop-color="#145A93" stop-opacity=".32"/></linearGradient></defs>
+    <g fill="none" stroke="#145A93" stroke-opacity=".28" stroke-width=".5"><circle r="96"/><circle r="72"/><circle r="48"/><circle r="24"/><path d="M-100 0H100M0-100V100M-68-68 68 68M-68 68 68-68" stroke-opacity=".14"/></g>
+    <g id="ticks" stroke="#145A93" stroke-opacity=".3" stroke-width=".5"></g>
+    <g class="sweep"><path d="M0 0L96 0A96 96 0 0 0 67.9-67.9Z" fill="url(#sg)" transform="rotate(45)"/><path d="M0 0L96 0" stroke="#145A93" stroke-opacity=".6" stroke-width=".8" transform="rotate(45)"/></g>
     <circle cx="38" cy="-30" r="2.6" fill="#D99A3A"/><circle cx="38" cy="-30" r="6" fill="#D99A3A" fill-opacity=".2"/>
-    <circle cx="-44" cy="40" r="2" fill="#1B6CA8"/><circle cx="22" cy="58" r="1.6" fill="#3A9BD5"/><circle r="1.6" fill="#1B6CA8"/>
+    <circle cx="-44" cy="40" r="2" fill="#145A93"/><circle cx="22" cy="58" r="1.6" fill="#2C82BD"/><circle r="1.6" fill="#145A93"/>
   </svg></div>
   <div id="ship" class="act"><svg id="shipsvg" viewBox="0 0 800 260" aria-hidden="true"></svg></div>
   <div id="ctrs"></div>
   <div id="waves" class="act"><svg viewBox="0 0 3200 200" preserveAspectRatio="none" aria-hidden="true">
-    <path class="w1" fill="#3A9BD5" fill-opacity=".22"></path><path class="w2" fill="#1B6CA8" fill-opacity=".2"></path><path class="w3" fill="#1B6CA8" fill-opacity=".38"></path>
+    <path class="w1" fill="#2C82BD" fill-opacity=".22"></path><path class="w2" fill="#145A93" fill-opacity=".2"></path><path class="w3" fill="#145A93" fill-opacity=".38"></path>
   </svg></div>
 
   <!-- 1 cover -->
   <section class="slide cover">
     <div class="badge a" style="--d:0"><svg viewBox="0 0 24 24"><circle cx="12" cy="5" r="2"/><path d="M12 7v14M5 12H3a9 9 0 0 0 18 0h-2M8 11h8"/></svg></div>
-    <h1 class="a" style="--d:100" data-e="c1">عنوان البحث</h1>
-    <p class="sub a" style="--d:250" data-e="c2">عنوان فرعي أو وصف مختصر للبحث</p>
-    <p class="meta a" style="--d:400" data-e="c3">اسم الباحث · اسم المادة · التاريخ</p>
+    <h1 class="a" style="--d:100" data-e="c1">Research Title</h1>
+    <p class="sub a" style="--d:250" data-e="c2">A subtitle or a short description of the research</p>
+    <p class="meta a" style="--d:400" data-e="c3">Presenter name · Course · Date</p>
   </section>
   <!-- 2 intro -->
   <section class="slide">
-    <h2 class="t a" data-e="i0">المقدمة</h2>
+    <h2 class="t a" data-e="i0">Introduction</h2>
     <div class="box" data-b="0">
-      <p class="a" style="--d:150;font-size:27px;color:var(--ink)" data-e="i1">اكتب هنا مقدمة البحث: ما الموضوع، ولماذا هو مهم، وما الذي سيعرضه هذا العرض. فقرة قصيرة من ثلاثة أسطر تكفي.</p>
+      <p class="a" style="--d:150;font-size:27px;color:var(--ink)" data-e="i1">Introduce your research here: what the topic is, why it matters, and what this presentation will cover. Three short lines are enough.</p>
       <ul class="list a" style="--d:300;margin-top:14px">
-        <li><svg viewBox="0 0 24 24"><circle cx="12" cy="5" r="2"/><path d="M12 7v14M5 12H3a9 9 0 0 0 18 0h-2"/></svg><span data-e="i2">النقطة الأولى في المقدمة</span></li>
-        <li><svg viewBox="0 0 24 24"><circle cx="12" cy="5" r="2"/><path d="M12 7v14M5 12H3a9 9 0 0 0 18 0h-2"/></svg><span data-e="i3">النقطة الثانية في المقدمة</span></li>
-        <li><svg viewBox="0 0 24 24"><circle cx="12" cy="5" r="2"/><path d="M12 7v14M5 12H3a9 9 0 0 0 18 0h-2"/></svg><span data-e="i4">النقطة الثالثة في المقدمة</span></li>
+        <li><svg viewBox="0 0 24 24"><circle cx="12" cy="5" r="2"/><path d="M12 7v14M5 12H3a9 9 0 0 0 18 0h-2"/></svg><span data-e="i2">First key point</span></li>
+        <li><svg viewBox="0 0 24 24"><circle cx="12" cy="5" r="2"/><path d="M12 7v14M5 12H3a9 9 0 0 0 18 0h-2"/></svg><span data-e="i3">Second key point</span></li>
+        <li><svg viewBox="0 0 24 24"><circle cx="12" cy="5" r="2"/><path d="M12 7v14M5 12H3a9 9 0 0 0 18 0h-2"/></svg><span data-e="i4">Third key point</span></li>
       </ul>
     </div>
   </section>
   <!-- 3 three ideas -->
   <section class="slide">
-    <h2 class="t a" data-e="k0">ثلاث أفكار رئيسية</h2>
-    <div class="box" data-b="0"><div class="ico a" style="--d:500"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg></div><h3 class="a" style="--d:550" data-e="k1">الفكرة الأولى</h3><div class="rule a" style="--d:600"></div><p class="a" style="--d:650" data-e="k2">اكتب وصفاً مختصراً هنا في سطرين أو ثلاثة يوضح الفكرة.</p></div>
-    <div class="box" data-b="1"><div class="ico a" style="--d:700"><svg viewBox="0 0 24 24"><path d="M3 20h18M6 16V9M11 16V5M16 16v-5M21 16V8"/></svg></div><h3 class="a" style="--d:750" data-e="k3">الفكرة الثانية</h3><div class="rule a" style="--d:800"></div><p class="a" style="--d:850" data-e="k4">اكتب وصفاً مختصراً هنا في سطرين أو ثلاثة يوضح الفكرة.</p></div>
-    <div class="box" data-b="2"><div class="ico a" style="--d:900"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/></svg></div><h3 class="a" style="--d:950" data-e="k5">الفكرة الثالثة</h3><div class="rule a" style="--d:1000"></div><p class="a" style="--d:1050" data-e="k6">اكتب وصفاً مختصراً هنا في سطرين أو ثلاثة يوضح الفكرة.</p></div>
+    <h2 class="t a" data-e="k0">Three Main Ideas</h2>
+    <div class="box" data-b="0"><div class="ico a" style="--d:500"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg></div><h3 class="a" style="--d:550" data-e="k1">First idea</h3><div class="rule a" style="--d:600"></div><p class="a" style="--d:650" data-e="k2">A short description of this idea in two or three lines.</p></div>
+    <div class="box" data-b="1"><div class="ico a" style="--d:700"><svg viewBox="0 0 24 24"><path d="M3 20h18M6 16V9M11 16V5M16 16v-5M21 16V8"/></svg></div><h3 class="a" style="--d:750" data-e="k3">Second idea</h3><div class="rule a" style="--d:800"></div><p class="a" style="--d:850" data-e="k4">A short description of this idea in two or three lines.</p></div>
+    <div class="box" data-b="2"><div class="ico a" style="--d:900"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/></svg></div><h3 class="a" style="--d:950" data-e="k5">Third idea</h3><div class="rule a" style="--d:1000"></div><p class="a" style="--d:1050" data-e="k6">A short description of this idea in two or three lines.</p></div>
   </section>
   <!-- 4 stats -->
   <section class="slide">
-    <h2 class="t a" data-e="n0">أرقام مهمة</h2>
-    <div class="box inv" data-b="0"><div class="num a" style="--d:500" data-e="n1">00%</div><div class="rule a" style="--d:550"></div><p class="a" style="--d:600" data-e="n2">وصف الرقم ومصدره في سطرين</p></div>
-    <div class="box" data-b="1"><div class="num a" style="--d:650" data-e="n3">00%</div><div class="rule a" style="--d:700"></div><p class="a" style="--d:750" data-e="n4">وصف الرقم ومصدره في سطرين</p></div>
-    <div class="box" data-b="2"><div class="num a" style="--d:800" data-e="n5">00%</div><div class="rule a" style="--d:850"></div><p class="a" style="--d:900" data-e="n6">وصف الرقم ومصدره في سطرين</p></div>
-    <div class="box" data-b="3"><div class="num a" style="--d:950" data-e="n7">00%</div><div class="rule a" style="--d:1000"></div><p class="a" style="--d:1050" data-e="n8">وصف الرقم ومصدره في سطرين</p></div>
-    <p class="a" style="--d:1200;position:absolute;right:100px;top:660px;margin:0;font-size:19px;color:var(--mute)" data-e="n9">المصدر: اكتب المصدر هنا</p>
+    <h2 class="t a" data-e="n0">Key Figures</h2>
+    <div class="box inv" data-b="0"><div class="num a" style="--d:500" data-e="n1">00%</div><div class="rule a" style="--d:550"></div><p class="a" style="--d:600" data-e="n2">What this number means and where it comes from</p></div>
+    <div class="box" data-b="1"><div class="num a" style="--d:650" data-e="n3">00%</div><div class="rule a" style="--d:700"></div><p class="a" style="--d:750" data-e="n4">What this number means and where it comes from</p></div>
+    <div class="box" data-b="2"><div class="num a" style="--d:800" data-e="n5">00%</div><div class="rule a" style="--d:850"></div><p class="a" style="--d:900" data-e="n6">What this number means and where it comes from</p></div>
+    <div class="box" data-b="3"><div class="num a" style="--d:950" data-e="n7">00%</div><div class="rule a" style="--d:1000"></div><p class="a" style="--d:1050" data-e="n8">What this number means and where it comes from</p></div>
+    <p class="a" style="--d:1200;position:absolute;left:100px;top:660px;margin:0;font-size:19px;color:var(--mute)" data-e="n9">Source: add your source here</p>
   </section>
   <!-- 5 timeline -->
   <section class="slide">
-    <h2 class="t a" data-e="m0">المراحل</h2>
+    <h2 class="t a" data-e="m0">Timeline</h2>
     <div class="route a" style="--d:200"></div>
     <div id="stops"></div>
   </section>
   <!-- 6 chart -->
   <section class="slide">
-    <h2 class="t a" data-e="g0">رسم بياني</h2>
+    <h2 class="t a" data-e="g0">Chart</h2>
     <div class="axis a" style="--d:300"></div>
     <div id="vals"></div>
-    <div class="panel a" style="--d:900;left:1080px;top:230px;width:420px;height:420px"><h3 data-e="g1">قراءة الرسم</h3><p data-e="g2">اكتب هنا أهم ما يظهره الرسم، مثل الارتفاع أو الانخفاض وسببه. غيّري الأرقام فوق الأعمدة في وضع التعديل فتتغير أطوالها.</p></div>
+    <div class="panel a" style="--d:900;left:100px;top:230px;width:420px;height:420px"><h3 data-e="g1">What the chart shows</h3><p data-e="g2">Write the main takeaway here, such as a rise or a drop and its cause. Change the numbers above the bars in edit mode and the bars resize.</p></div>
   </section>
   <!-- 7 key message -->
   <section class="slide">
-    <h2 class="t a" data-e="q0">الفكرة الرئيسية</h2>
-    <p class="msg k a" style="--d:600;margin:0" data-e="q1">النتيجة الأهم</p>
-    <p class="msg big a" style="--d:750;margin:0" data-e="q2">اكتب هنا الجملة الأهم في بحثك، الفكرة التي تريد أن يتذكرها الحضور.</p>
-    <p class="msg s a" style="--d:950;margin:0" data-e="q3">سطر داعم يشرح الفكرة أو يذكر مصدرها.</p>
+    <h2 class="t a" data-e="q0">Key Message</h2>
+    <p class="msg k a" style="--d:600;margin:0" data-e="q1">The main finding</p>
+    <p class="msg big a" style="--d:750;margin:0" data-e="q2">Write the one sentence you want the audience to remember from your research.</p>
+    <p class="msg s a" style="--d:950;margin:0" data-e="q3">A supporting line that explains it or cites its source.</p>
   </section>
   <!-- 8 references -->
   <section class="slide">
-    <h2 class="t a" data-e="r0">المراجع</h2>
-    <ul class="list sm a" id="refs" style="--d:250;position:absolute;right:100px;top:220px;width:1000px"></ul>
+    <h2 class="t a" data-e="r0">References</h2>
+    <ul class="list sm a" id="refs" style="--d:250;position:absolute;left:100px;top:220px;width:1000px"></ul>
   </section>
   <!-- 9 thanks -->
   <section class="slide cover">
-    <h1 class="a" style="--d:100;top:150px" data-e="z1">شكراً لكم</h1>
-    <p class="sub a" style="--d:300;top:300px" data-e="z2">أسئلة واستفسارات</p>
+    <h1 class="a" style="--d:100;top:150px" data-e="z1">Thank You</h1>
+    <p class="sub a" style="--d:300;top:300px" data-e="z2">Questions?</p>
     <div id="anchorDrop"><div class="chain"></div><div class="drop"><svg viewBox="0 0 24 24"><circle cx="12" cy="5" r="2"/><path d="M12 7v14M5 12H3a9 9 0 0 0 18 0h-2M8 11h8"/></svg></div></div>
   </section>
 </div></div>
 
-<div id="rot">للعرض الأفضل اقلبي الجوال بالعرض</div>
+<div id="rot">Turn your phone sideways for the best view</div>
 <div id="note"></div>
-<nav id="ui" aria-label="التنقل">
-  <button id="next" aria-label="الشريحة التالية">التالي ‹</button>
-  <button id="prev" aria-label="الشريحة السابقة">› السابق</button>
+<nav id="ui" aria-label="Navigation">
+  <button id="prev" aria-label="Previous slide">‹ Back</button>
+  <button id="next" aria-label="Next slide">Next ›</button>
   <span id="count">1 / 9</span>
   <div id="bar"><i></i></div>
-  <button id="edit" aria-pressed="false">تعديل النص</button>
-  <button id="copy">نسخ الصفحة</button>
-  <button id="reset">استرجاع الأصل</button>
-  <button id="full" aria-label="ملء الشاشة">⛶</button>
+  <button id="edit" aria-pressed="false">Edit text</button>
+  <button id="copy">Copy page</button>
+  <button id="reset">Reset text</button>
+  <button id="full" aria-label="Full screen">⛶</button>
 </nav>
 
 <script>
 {
 const stage=document.getElementById('stage');
 const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
-const KEY='radar-sea-deck-v1';
+const KEY='radar-sea-deck-en-v1';
+const M=r=>({...r,x:1600-r.x-r.w});
 const ANCHOR='<svg viewBox="0 0 24 24"><circle cx="12" cy="5" r="2"/><path d="M12 7v14M5 12H3a9 9 0 0 0 18 0h-2"/></svg>';
 
 /* ---- build ship drawing ---- */
 const HERO=[1,3,5,7,9];
 {
   let seed=7; const rnd=()=>(seed=seed*16807%2147483647)/2147483647;
-  const cols=['#1B6CA8','#3A9BD5','#D99A3A','#7FB8E0','#2E4A6B','#CFE3F3','#1B6CA8','#3A9BD5'];
+  const cols=['#145A93','#2C82BD','#D99A3A','#7FB8E0','#2E4A6B','#CFE3F3','#145A93','#2C82BD'];
   const hts=[2,3,3,3,3,3,3,3,3,3,2]; let c='';
   hts.forEach((h,k)=>{for(let r=0;r<h;r++){if(r===2&&HERO.includes(k))continue;const x=95+46*k,y=138-(r+1)*30;
     c+=`<rect x="${x}" y="${y}" width="43" height="27" fill="${cols[Math.floor(rnd()*cols.length)]}"/><path d="M${x+11} ${y+4}v19M${x+21.5} ${y+4}v19M${x+32} ${y+4}v19" stroke="#fff" stroke-opacity=".25" stroke-width="1.2"/>`;}});
-  let win='';for(const y of [78,100])for(let i=0;i<5;i++)win+=`<rect x="${635+19*i}" y="${y}" width="11" height="12" fill="#1B6CA8"/>`;
+  let win='';for(const y of [78,100])for(let i=0;i<5;i++)win+=`<rect x="${635+19*i}" y="${y}" width="11" height="12" fill="#145A93"/>`;
   $('#shipsvg').innerHTML=`<defs><clipPath id="hull"><path d="M0 138L795 142L770 232L75 232Z"/></clipPath></defs>
    ${c}<rect x="625" y="62" width="105" height="76" fill="#fff"/><rect x="613" y="50" width="127" height="16" fill="#fff"/><rect x="617" y="52" width="120" height="8" fill="#0B2545"/>${win}
    <rect x="738" y="70" width="42" height="68" fill="#fff"/><path d="M744 72L750 12H782L776 72Z" fill="#D99A3A"/><rect x="749" y="12" width="33" height="10" fill="#0B2545"/>
    <path d="M55 138V75" stroke="#0B2545" stroke-width="4"/><path d="M55 78L30 120" stroke="#0B2545" stroke-width="1.5"/>
-   <path d="M0 138L795 142L770 232L75 232Z" fill="#0B2545"/><g clip-path="url(#hull)"><rect y="202" width="800" height="40" fill="#1B6CA8"/><rect y="156" width="800" height="6" fill="#fff" fill-opacity=".8"/></g>`;
+   <path d="M0 138L795 142L770 232L75 232Z" fill="#0B2545"/><g clip-path="url(#hull)"><rect y="202" width="800" height="40" fill="#145A93"/><rect y="156" width="800" height="6" fill="#fff" fill-opacity=".8"/></g>`;
 }
 /* radar ticks */
 {let t='';for(let a=0;a<360;a+=5){const r1=96,r2=a%30?99:102,c=Math.cos(a*Math.PI/180),s=Math.sin(a*Math.PI/180);t+=`<line x1="${r1*c}" y1="${r1*s}" x2="${r2*c}" y2="${r2*s}"/>`}$('#ticks').innerHTML=t;}
@@ -232,17 +233,17 @@ const HERO=[1,3,5,7,9];
  const p=$$('#waves path');p[0].setAttribute('d',wave(24,14,400,0));p[1].setAttribute('d',wave(52,12,320,1.3));p[2].setAttribute('d',wave(84,10,200,2.4));}
 
 /* containers */
-const CC=['#1B6CA8','#D99A3A','#3A9BD5','#2E4A6B','#1B6CA8'];
+const CC=['#145A93','#D99A3A','#2C82BD','#2E4A6B','#145A93'];
 $('#ctrs').innerHTML=CC.map((c,i)=>`<div class="act ctr" style="--c:${c};--i:${i}"></div>`).join('');
 const ctrs=$$('.ctr');
 
 /* stops + chart labels + refs */
 const STG=5,SW=250,SG=30,SX0=1485;
-$('#stops').innerHTML=[...Array(STG)].map((_,i)=>{const x=SX0-(i+1)*SW-i*SG;return `<div class="stop a ${i?'':'first'}" style="--d:${300+i*120};left:${x+SW/2-23}px">${i+1}</div>
- <div class="box" style="left:${x}px;top:380px;width:${SW}px;height:300px;padding:26px 24px"><div class="a" style="--d:${550+i*130};font-size:19px;font-weight:700;color:${i?'var(--sea)':'var(--sand)'}" data-e="m${i}a">التاريخ</div><h3 class="a" style="--d:${600+i*130};font-size:26px" data-e="m${i}b">عنوان المرحلة</h3><p class="a" style="--d:${650+i*130};font-size:19px" data-e="m${i}c">وصف مختصر لما يحدث في هذه المرحلة</p></div>`}).join('');
+$('#stops').innerHTML=[...Array(STG)].map((_,i)=>{const x=1600-(SX0-(i+1)*SW-i*SG)-SW;return `<div class="stop a ${i?'':'first'}" style="--d:${300+i*120};left:${x+SW/2-23}px">${i+1}</div>
+ <div class="box" style="left:${x}px;top:380px;width:${SW}px;height:300px;padding:26px 24px"><div class="a" style="--d:${550+i*130};font-size:19px;font-weight:700;color:${i?'var(--sea)':'var(--sand)'}" data-e="m${i}a">Date</div><h3 class="a" style="--d:${600+i*130};font-size:26px" data-e="m${i}b">Stage title</h3><p class="a" style="--d:${650+i*130};font-size:19px" data-e="m${i}c">A short note on what happens in this stage</p></div>`}).join('');
 const CATS=['2022','2023','2024','2025','2026'],VALS=[12,18,26,34,45];
 $('#vals').innerHTML=VALS.map((v,i)=>`<div class="val a" style="--d:${900+i*120}" data-e="v${i}">${v}</div><div class="cat a" style="--d:${400+i*80}" data-e="w${i}">${CATS[i]}</div>`).join('');
-$('#refs').innerHTML=[...Array(6)].map((_,i)=>`<li>${ANCHOR}<span data-e="r${i+1}">اسم المؤلف، عنوان المرجع، الناشر، السنة</span></li>`).join('');
+$('#refs').innerHTML=[...Array(6)].map((_,i)=>`<li>${ANCHOR}<span data-e="r${i+1}">Author, Title of the source, Publisher, Year</span></li>`).join('');
 
 /* ---- states (the morph) ---- */
 const WLINE=h=>900-h+30;
@@ -251,9 +252,10 @@ const onShip=(s,i)=>({x:s.x+(95+46*HERO[i])/800*s.w,y:s.y+48/260*s.h,w:43/800*s.
 const row=(n,y,w,h,gap,x1=1500)=>[...Array(n)].map((_,i)=>({x:x1-(i+1)*w-i*gap,y,w,h,m:'card'}));
 function chartBars(){
   const vs=$$('#vals .val').map(e=>parseFloat(e.textContent.replace(/[^\d.\-]/g,''))||0),mx=Math.max(...vs,1);
-  return vs.map((v,i)=>{const h=Math.max(30,Math.round(420*v/mx));return{x:140+i*175,y:748-h,w:120,h,m:'bar'}});
+  return vs.map((v,i)=>{const h=Math.max(30,Math.round(420*v/mx));return{x:650+i*175,y:748-h,w:120,h,m:'bar'}});
 }
-function S(i){
+function S(i){const st=S0(i);const o={...st,ship:{...M(st.ship),h:st.ship.h},radar:M(st.radar),c:st.c.map(c=>c.m==='bar'?c:M(c))};if(st.boxes)o.boxes=st.boxes.map(b=>b.m?M(b):M(b));return o}
+function S0(i){
   switch(i){
   case 0:{const s=ship(780,760,180);return{ship:s,radar:{x:60,y:110,w:640},waves:180,c:ctrs.map((_,k)=>onShip(s,k))}}
   case 1:{const s=ship(-700,1560,150);return{ship:s,radar:{x:-220,y:-220,w:440},waves:150,c:ctrs.map((_,k)=>onShip(s,k)),boxes:[{x:860,y:210,w:640,h:470}]}}
@@ -279,7 +281,7 @@ function go(i,instant){
   $('#waves').style.height=st.waves+'px';
   ctrs.forEach((c,k)=>{place(c,st.c[k]);c.className='act ctr '+(st.c[k].m||'')});
   (st.boxes||[]).forEach((b,k)=>{const el=slides[i].querySelector(`.box[data-b="${k}"]`);if(el)place(el,b)});
-  if(i===8){const s=st.ship,ad=$('#anchorDrop');ad.style.cssText=`position:absolute;left:${s.x+30/800*s.w}px;top:${s.y+150/260*s.h}px`}
+  if(i===8){const s=st.ship,ad=$('#anchorDrop');ad.style.cssText=`position:absolute;left:${s.x+s.w-30/800*s.w}px;top:${s.y+150/260*s.h}px`}
   if(i===5)chartBars().forEach((b,k)=>{const v=$$('#vals .val')[k],c=$$('#vals .cat')[k];v.style.left=(b.x-10)+'px';v.style.top=(b.y-52)+'px';c.style.left=(b.x-10)+'px'});
   if(instant||st.jump){stage.offsetWidth;all.forEach(e=>e.style.transition='')}
   slides.forEach((s,k)=>{s.classList.toggle('on',k===i);s.classList.toggle('out',k===cur&&k!==i)});
@@ -295,12 +297,12 @@ addEventListener('resize',fit);fit();
 const next=()=>go(cur+1),prev=()=>go(cur-1);
 $('#next').onclick=next;$('#prev').onclick=prev;
 addEventListener('keydown',e=>{if(editing&&document.activeElement?.isContentEditable)return;
-  if(['ArrowLeft','ArrowDown','PageDown',' ','Enter'].includes(e.key)){e.preventDefault();next()}
-  else if(['ArrowRight','ArrowUp','PageUp'].includes(e.key)){e.preventDefault();prev()}
+  if(['ArrowRight','ArrowDown','PageDown',' ','Enter'].includes(e.key)){e.preventDefault();next()}
+  else if(['ArrowLeft','ArrowUp','PageUp'].includes(e.key)){e.preventDefault();prev()}
   else if(e.key==='Home')go(0);else if(e.key==='End')go(N-1)});
-$('#view').addEventListener('click',e=>{if(editing)return;e.clientX<innerWidth/3?next():e.clientX>innerWidth*2/3?prev():next()});
+$('#view').addEventListener('click',e=>{if(editing)return;e.clientX<innerWidth/3?prev():next()});
 let tx=null;$('#view').addEventListener('touchstart',e=>{tx=e.touches[0].clientX},{passive:true});
-$('#view').addEventListener('touchend',e=>{if(tx==null||editing)return;const dx=e.changedTouches[0].clientX-tx;if(Math.abs(dx)>40){dx>0?next():prev()}tx=null});
+$('#view').addEventListener('touchend',e=>{if(tx==null||editing)return;const dx=e.changedTouches[0].clientX-tx;if(Math.abs(dx)>40){dx<0?next():prev()}tx=null});
 
 /* editing */
 const note=t=>{const n=$('#note');n.textContent=t;n.classList.add('show');clearTimeout(note.t);note.t=setTimeout(()=>n.classList.remove('show'),1800)};
@@ -311,12 +313,12 @@ eds.forEach(e=>e.addEventListener('input',()=>{save();if(cur===5&&e.closest('#va
 $('#edit').onclick=()=>{editing=!editing;document.body.classList.toggle('edit',editing);$('#edit').setAttribute('aria-pressed',editing);
   eds.forEach(e=>editing?e.setAttribute('contenteditable','plaintext-only'):e.removeAttribute('contenteditable'));
   if(editing&&eds[0].contentEditable!=='plaintext-only')eds.forEach(e=>e.setAttribute('contenteditable','true'));
-  note(editing?'اضغطي على أي نص واكتبي. يُحفظ تلقائياً في هذا المتصفح':'تم الحفظ')};
+  note(editing?'Tap any text and type. Changes save in this browser':'Saved')};
 $('#copy').onclick=async()=>{const d=document.documentElement.cloneNode(true);d.querySelector('body').classList.remove('edit');
   d.querySelectorAll('[contenteditable]').forEach(e=>e.removeAttribute('contenteditable'));d.querySelectorAll('.slide').forEach(s=>s.classList.remove('on','out'));
-  try{await navigator.clipboard.writeText('<!DOCTYPE html>\n'+d.outerHTML);note('تم نسخ الصفحة بنصوصك')}catch(e){note('ما قدرت أنسخ، جربي من متصفح ثاني')}};
+  try{await navigator.clipboard.writeText('<!DOCTYPE html>\n'+d.outerHTML);note('Page copied with your text')}catch(e){note('Copy failed, try another browser')}};
 $('#reset').onclick=()=>{try{localStorage.removeItem(KEY)}catch(e){}location.reload()};
-$('#full').onclick=async()=>{try{document.fullscreenElement?await document.exitFullscreen():await document.documentElement.requestFullscreen()}catch(e){note('ملء الشاشة غير متاح هنا')}};
+$('#full').onclick=async()=>{try{document.fullscreenElement?await document.exitFullscreen():await document.documentElement.requestFullscreen()}catch(e){note('Full screen is not available here')}};
 
 /* start */
 const h=parseInt((location.hash.match(/^#s(\d+)$/)||[])[1]||'1',10)-1;
