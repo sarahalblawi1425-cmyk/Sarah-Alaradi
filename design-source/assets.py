@@ -177,6 +177,18 @@ def ship():
     # mast at bow
     d.line([P(0.55),P(1.38),P(0.55),P(0.75)], fill=NV+(255,), width=int(P(0.04)))
     d.line([P(0.55),P(0.78),P(0.3),P(1.2)], fill=NV+(180,), width=int(P(0.015)))
+    # water / foam at the waterline (moves with the ship)
+    for (base,amp,wl,ph,col,a) in [(2.2,0.05,0.9,0.0,SEA,110),(2.32,0.045,0.7,1.4,(255,255,255),150),(2.4,0.05,1.1,2.2,OCEAN,120)]:
+        layer=Image.new('RGBA',im.size,(0,0,0,0)); ld=ImageDraw.Draw(layer)
+        pts=[(P(-0.2),P(H))]+[(P(-0.2+8.4*i/400),P(base+amp*math.sin(2*math.pi*(8.4*i/400)/wl+ph))) for i in range(401)]+[(P(8.2),P(H))]
+        ld.polygon(pts,fill=col+(a,))
+        # fade the ends
+        m=Image.new('L',im.size,0); md=ImageDraw.Draw(m)
+        w=im.size[0]
+        for x in range(0,w,4):
+            t=x/w; f=min(1,t/0.1,(1-t)/0.1); md.rectangle([x,0,x+4,im.size[1]],fill=int(255*max(0,f)))
+        layer.putalpha(Image.composite(layer.getchannel('A'),Image.new('L',im.size,0),m))
+        im.alpha_composite(layer)
     return fin(im,'ship.png')
 def wave_front():
     W,H=13.333,0.8; im=canvas(W,H)
