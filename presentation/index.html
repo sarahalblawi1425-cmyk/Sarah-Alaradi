@@ -170,7 +170,6 @@ td.na{color:var(--mute)}
 .line{font-size:46px;font-weight:800;line-height:1.15;letter-spacing:-.02em;color:#fff}
 .x{color:var(--red);font-weight:800;margin-right:6px}
 .chk{color:#1f8a5b;font-weight:800;margin-right:6px}
-.qr{width:240px;height:240px;border:3px dashed var(--pale);border-radius:22px;display:grid;place-items:center;text-align:center;color:var(--mute);font-weight:700;background:#fff}
 .btn{display:inline-flex;align-items:center;gap:10px;padding:16px 28px;border-radius:999px;background:var(--ocean);color:#fff;font-weight:800;font-size:22px;text-decoration:none}
 /* UI */
 #ui{position:fixed;left:0;right:0;bottom:0;z-index:20;display:flex;align-items:center;gap:10px;padding:10px max(16px,env(safe-area-inset-left,0px));pointer-events:none}
@@ -228,7 +227,7 @@ body.edit [data-e]:focus{outline-color:var(--sand)}
 <section class="slide">
   <h1 class="abs a" style="--d:0;left:90px;top:150px;width:780px;font-size:64px;font-weight:800;line-height:1.04;letter-spacing:-.035em">Marine War-Risk Insurance in Saudi Arabia</h1>
   <h2 class="abs a" style="--d:150;left:90px;top:300px;width:780px;font-size:44px;font-weight:800;color:var(--ocean);letter-spacing:-.02em">Who Decides the Risk?</h2>
-  <p class="abs a" style="--d:300;left:90px;top:372px;font-size:22px;font-weight:600;color:var(--ink)">Sarah Alaradi · RES400</p>
+  <p class="abs a" style="--d:300;left:90px;top:372px;font-size:22px;font-weight:600;color:var(--ink)">Sarah Alblawi · RES400</p>
   <div class="abs a tint" style="--d:500;left:90px;top:440px;width:700px;border-left:5px solid var(--sand);border-radius:6px 22px 22px 6px">
     <p style="font-size:24px;color:var(--ink);font-weight:600;line-height:1.4">Who decides how risky Saudi sea routes are, and can Saudi Arabia have its own say?</p>
   </div>
@@ -527,12 +526,13 @@ body.edit [data-e]:focus{outline-color:var(--sand)}
           <tbody>
             <tr><td>USA</td><td>Government plan, $40 billion</td><td>A private insurer</td><td class="none">None</td></tr>
             <tr><td>Ukraine</td><td>Government backing</td><td>London insurers</td><td class="none">None</td></tr>
-            <tr><td>India</td><td>National pool, $1.5 billion</td><td class="na">add from research</td><td class="none">None</td></tr>
-            <tr><td>South Korea</td><td class="na">add from research</td><td>Each insurer on its own</td><td class="none">None</td></tr>
-            <tr><td>Russia</td><td class="na">add from research</td><td class="na">add from research</td><td class="none">None</td></tr>
-            <tr><td>Arab countries</td><td class="na">add from research</td><td class="na">add from research</td><td class="none">None</td></tr>
+            <tr><td>India</td><td>National pool, $1.5 billion</td><td class="na">—</td><td class="none">None</td></tr>
+            <tr><td>South Korea</td><td class="na">—</td><td>Each insurer on its own</td><td class="none">None</td></tr>
+            <tr><td>Russia</td><td class="na">—</td><td class="na">—</td><td class="none">None</td></tr>
+            <tr><td>Arab countries</td><td class="na">—</td><td class="na">—</td><td class="none">None</td></tr>
           </tbody>
         </table>
+        <p class="src" style="margin-top:8px">— not found in the sources I used</p>
       </div>
       <div class="col" style="flex:1;gap:18px">
         <div class="card a" style="--d:400;padding:18px 22px"><h4>Money added (billions of dollars)</h4>
@@ -592,7 +592,7 @@ body.edit [data-e]:focus{outline-color:var(--sand)}
   <div class="abs row a" style="--d:600;left:200px;right:200px;top:520px;justify-content:center;gap:12px;flex-wrap:wrap">
     <span class="pill">Search routes from any port</span><span class="pill">Risk map, with the reasons</span><span class="pill">Saudi insurers and the pool</span><span class="pill">Method: no black box</span>
   </div>
-  <div class="abs a" style="--d:800;left:0;right:0;top:600px;text-align:center"><a class="btn" id="marsahLink" href="#" target="_blank" rel="noopener">Open the Marsah website →</a></div>
+  <div class="abs a" style="--d:800;left:0;right:0;top:600px;text-align:center"><span class="btn">Live demo →</span></div>
 </section>
 
 <!-- 16 CHALLENGES -->
@@ -663,14 +663,12 @@ body.edit [data-e]:focus{outline-color:var(--sand)}
     </div>
   </div>
   <p class="abs a" style="--d:1100;left:90px;top:650px;width:780px;font-size:27px;font-weight:800;color:#fff;line-height:1.25">A country that carries the cargo of a region should be able to say what that cargo risks.</p>
-  <p class="abs a" style="--d:1200;left:90px;top:745px;width:780px;font-size:14px;color:#8fb1d3">Full dissertation title</p>
 </section>
 
 <!-- 20 QUESTIONS -->
 <section class="slide">
   <h1 class="abs a" style="--d:100;left:90px;top:130px;font-size:96px;font-weight:800;letter-spacing:-.04em">Thank you</h1>
   <p class="abs a" style="--d:300;left:90px;top:250px;font-size:44px;font-weight:800;color:var(--ocean)">Questions?</p>
-  <div class="abs a" style="--d:500;left:1180px;top:120px;text-align:center"><div class="qr" id="qr">Marsah<br>QR code</div><p style="margin-top:10px;font-weight:700;color:var(--ink)">Try Marsah</p></div>
 </section>
 </div></div>
 
@@ -750,7 +748,7 @@ const SL=[
  {ship:[1240,300],waves:90,radar:R0},
  {ship:[1240,300],waves:90,radar:R0},
  {ship:[960,580],waves:200,radar:[1080,-120,560],black:1,night:1},
- {ship:[160,760],waves:190,radar:[720,60,380],anchor:1}
+ {ship:[160,760],waves:190,radar:[1060,40,460],anchor:1}
 ];
 const slides=$$('.slide'),N=slides.length;
 const WL=h=>900-h+30;
@@ -801,7 +799,7 @@ $('#view').addEventListener('touchend',e=>{if(tx==null||editing)return;const dx=
 
 /* editing */
 const note=t=>{const n=$('#note');n.textContent=t;n.classList.add('show');clearTimeout(note.t);note.t=setTimeout(()=>n.classList.remove('show'),1800)};
-const eds=$$('.slide h1,.slide h2,.slide h3,.slide h4,.slide p,.slide td,.slide th,.slide .pill,.slide .big,.slide .mid,.slide .node,.slide .hb .l,.slide .hb .v,.slide .gr .l,.slide .qr');
+const eds=$$('.slide h1,.slide h2,.slide h3,.slide h4,.slide p,.slide td,.slide th,.slide .pill,.slide .big,.slide .mid,.slide .node,.slide .hb .l,.slide .hb .v,.slide .gr .l');
 eds.forEach((e,i)=>e.dataset.e='e'+i);
 try{const sv=JSON.parse(localStorage.getItem(KEY)||'{}');eds.forEach(e=>{if(sv[e.dataset.e]!=null)e.innerHTML=sv[e.dataset.e]})}catch(e){}
 let tm;const save=()=>{clearTimeout(tm);tm=setTimeout(()=>{const o={};eds.forEach(e=>o[e.dataset.e]=e.innerHTML);try{localStorage.setItem(KEY,JSON.stringify(o))}catch(e){}},300)};
