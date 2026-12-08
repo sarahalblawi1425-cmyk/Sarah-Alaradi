@@ -136,7 +136,7 @@ def slide_number_box(s,x,y,w,h,size=10,color=OCEAN):
     if end is not None: p.remove(end); p.append(end)
 
 def content_chrome(s):
-    pic(s,asset('radar_corner.png'),0,0,2.3,2.3)
+    pic(s,asset('radar_corner_ns.png'),0,0,2.3,2.3)
     pic(s,asset('wave_line.png'),1.35,6.96,10.6,0.22)
     anchor_pic(s,12.48,6.97,0.2,'sea')
     oval(s,0.84,7.07,0.36,fill=WHITE,line=PALE,lw=1)
@@ -252,7 +252,7 @@ set_ph(ph_by_idx(L2,2),L,1.65,R_-6.9-0.4,5.0,anchor='t',prompt='النقطة ا�
 rename(LO,'عنوان فقط'); decorate(LO,content_chrome)
 set_ph(ph_by_idx(LO,0),2.5,0.38,R_-2.5,0.72,anchor='b',prompt='عنوان الشريحة')
 # Blank
-rename(LB,'فارغة'); decorate(LB,lambda s:(pic(s,asset('radar_corner.png'),0,0,2.3,2.3),pic(s,asset('wave_line.png'),1.35,6.96,10.6,0.22),anchor_pic(s,12.48,6.97,0.2,'sea')))
+rename(LB,'فارغة'); decorate(LB,lambda s:(pic(s,asset('radar_corner_ns.png'),0,0,2.3,2.3),pic(s,asset('wave_line.png'),1.35,6.96,10.6,0.22),anchor_pic(s,12.48,6.97,0.2,'sea')))
 # Picture with caption
 rename(LP,'صورة مع نص'); decorate(LP,content_chrome)
 set_ph(ph_by_idx(LP,0),2.5,0.38,R_-2.5,0.72,anchor='b',prompt='عنوان الشريحة')
@@ -374,6 +374,45 @@ for p in s.placeholders[1].text_frame.paragraphs:
     for r in p.runs: r.font.size=Pt(15)
 # 14 closing
 s=S(LT); s.shapes.title.text='شكراً لكم'; s.placeholders[1].text='أسئلة واستفسارات'
+
+
+# ================= motion (Morph) =================
+SHIP_R=2.6/8.0
+def ship(s,x,w,bottom):
+    h=w*SHIP_R; p=s.shapes.add_picture(asset('ship.png'),I(x),I(bottom-h*0.885),I(w),I(h)); p.name='!!ship'; return p
+def morph(s):
+    xml=('<mc:AlternateContent xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006">'
+         '<mc:Choice xmlns:p159="http://schemas.microsoft.com/office/powerpoint/2015/09/main" Requires="p159">'
+         '<p:transition xmlns:p="http://schemas.openxmlformats.org/presentationml/2006/main" '
+         'xmlns:p14="http://schemas.microsoft.com/office/powerpoint/2010/main" spd="slow" p14:dur="1600">'
+         '<p159:morph option="byObject"/></p:transition></mc:Choice>'
+         '<mc:Fallback><p:transition xmlns:p="http://schemas.openxmlformats.org/presentationml/2006/main" spd="slow"><p:fade/></p:transition></mc:Fallback>'
+         '</mc:AlternateContent>')
+    el=etree.fromstring(xml); s._element.find(qn('p:clrMapOvr')).addnext(el)
+slides=list(prs.slides); n=len(slides)
+sweeps=[30,55,75,45,20,60,35,70,25,50,65,40,30,55]
+for i,s in enumerate(slides,1):
+    if s.shapes.title is not None: s.shapes.title.name='!!title'
+    big = i in (1,n)
+    if big or i==3:
+        sw=s.shapes.add_picture(asset('sweep_big.png'),I(3.3-2.55),I(3.45-2.55),I(5.1),I(5.1))
+        sw.name='!!bigsweep'; sw.rotation={1:-40,3:-5,n:25}[i]
+        # send sweep behind text: move right after background picture
+        sp=s.shapes._spTree; sp.remove(sw._element); sp.insert(2,sw._element)
+    else:
+        sw=s.shapes.add_picture(asset('sweep.png'),I(0.25-1.85),I(0.25-1.85),I(3.7),I(3.7))
+        sw.name='!!sweep'; sw.rotation=sweeps[i-1]
+        sp=s.shapes._spTree; sp.remove(sw._element); sp.insert(2,sw._element)
+    t_=(i-2)/(n-3) if not big else 0
+    if i==1:   ship(s,R_-4.6,4.6,7.12)
+    elif i==n: ship(s,0.45,4.6,7.12)
+    elif i==3:
+        cx=11.7-t_*(11.7-1.95); ship(s,cx-1.3,2.6,7.15)
+    else:
+        cx=11.7-t_*(11.7-1.95); ship(s,cx-0.5,1.0,7.1)
+    if big or i==3:
+        wf=s.shapes.add_picture(asset('wave_front.png'),0,I(6.72),I(13.333),I(0.8)); wf.name='!!wavefront'
+    morph(s)
 
 out=os.environ.get('OUT','/tmp/claude-0/s/378194930833/scratchpad/build/template.pptx')
 prs.save(out); print('saved',out,len(prs.slides),'layouts',len(prs.slide_layouts))
