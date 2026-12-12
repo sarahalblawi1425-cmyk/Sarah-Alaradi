@@ -186,9 +186,6 @@ td.na{color:var(--mute)}
 body.edit [data-e]{outline:2px dashed rgba(20,90,147,.45);outline-offset:3px;border-radius:4px;cursor:text}
 body.edit [data-e]:focus{outline-color:var(--sand)}
 #rot{display:none}
-.notes{display:none}
-#notesPanel{position:fixed;left:50%;bottom:70px;transform:translateX(-50%);width:min(900px,calc(100% - 32px));max-height:38vh;overflow:auto;z-index:22;background:rgba(11,37,69,.95);color:#e8f1fa;border-radius:16px;padding:16px 20px;font-size:17px;line-height:1.55;display:none}
-body.shownotes #notesPanel{display:block}
 @media (orientation:portrait) and (max-width:700px){#rot{display:block;position:fixed;top:14px;left:16px;right:16px;z-index:21;text-align:center;font-size:14px;color:var(--grey)}}
 @media (prefers-reduced-motion:reduce){.act,.a,.st,.bar i,.dv i,.lay,.gb{transition-duration:.01s!important;transition-delay:0s!important}.sweep,.w1,.w2,.w3{animation:none}}
 </style>
@@ -211,24 +208,23 @@ body.shownotes #notesPanel{display:block}
 
 <!-- 1 HOOK -->
 <section class="slide dark" data-night="1">
-  <aside class="notes">Imagine a ship this summer, about to pass Bab el-Mandeb. Before it goes, the crew takes down the Saudi flag and paints the whole ship black. [pause] An engineer from a Saudi company told me this himself. Saudi ships were being targeted, so the safest thing was to not look Saudi. [click] But the danger was only half the story. The other half was the bill. One week of war insurance for a 100-million-dollar ship used to cost about 940 thousand riyals. This summer, Saudi tankers at Yanbu paid 3%. That is over 11 million riyals. [click] In the same water, a ship with no Saudi link paid about 0.3%. Same water. Same week. Ten times the price.</aside>
   <p class="abs a lbl" style="left:90px;top:60px;color:#8fb1d3">Bab el-Mandeb · summer 2026</p>
-  <div class="abs st glass" data-step="1" style="left:90px;top:120px;width:700px">
-    <h4 style="color:#f3c97e">One week of war insurance for a $100 million ship</h4>
-    <div class="hb" style="grid-template-columns:230px 1fr 140px"><span class="l" style="color:#fff">Before<br><small style="color:#8fb1d3">0.25% of value</small></span><div class="bar"><i style="--w:8.3%;--c:#7fb8e0"></i></div><span class="v" style="color:#fff">SAR 0.94M</span></div>
-    <div class="hb" style="grid-template-columns:230px 1fr 140px"><span class="l" style="color:#fff">This summer, Yanbu<br><small style="color:#8fb1d3">Saudi tankers · 3%</small></span><div class="bar"><i style="--w:100%;--c:#e2685c;--d:200"></i></div><span class="v" style="color:#fff">SAR 11.25M</span></div>
+  <div class="abs st glass" data-step="1" style="left:90px;top:110px;width:700px">
+    <h4 style="color:#f3c97e">One week of war cover for a ship worth $100 million</h4>
+    <div class="hb" style="grid-template-columns:230px 1fr 140px"><span class="l" style="color:#fff">Gulf, before 2026<br><small style="color:#8fb1d3">0.25% of value</small></span><div class="bar"><i style="--w:2.5%;--c:#7fb8e0"></i></div><span class="v" style="color:#fff">SAR 0.94M</span></div>
+    <div class="hb" style="grid-template-columns:230px 1fr 140px"><span class="l" style="color:#fff">Yanbu, Saudi tankers<br><small style="color:#8fb1d3">3% · summer 2026</small></span><div class="bar"><i style="--w:30%;--c:#f3c97e;--d:200"></i></div><span class="v" style="color:#fff">SAR 11.25M</span></div>
+    <div class="hb" style="grid-template-columns:230px 1fr 140px"><span class="l" style="color:#fff">Gulf, highest prices<br><small style="color:#8fb1d3">10% · summer 2026</small></span><div class="bar"><i style="--w:100%;--c:#e2685c;--d:400"></i></div><span class="v" style="color:#fff">SAR 37.5M</span></div>
   </div>
-  <div class="abs st glass" data-step="2" style="left:90px;top:400px;width:700px">
+  <div class="abs st glass" data-step="2" style="left:90px;top:470px;width:700px">
     <h4 style="color:#f3c97e">Same Red Sea water, same week</h4>
-    <div class="hb" style="grid-template-columns:230px 1fr 140px"><span class="l" style="color:#fff">Ship with no Saudi link</span><div class="bar"><i style="--w:10%;--c:#7fb8e0"></i></div><span class="v" style="color:#fff">about 0.3%</span></div>
+    <div class="hb" style="grid-template-columns:230px 1fr 140px"><span class="l" style="color:#fff">Ship with no Saudi link</span><div class="bar"><i style="--w:10%;--c:#7fb8e0"></i></div><span class="v" style="color:#fff">0.2–0.3%</span></div>
     <div class="hb" style="grid-template-columns:230px 1fr 140px"><span class="l" style="color:#fff">Saudi tanker</span><div class="bar"><i style="--w:100%;--c:#e2685c;--d:200"></i></div><span class="v" style="color:#fff">3%</span></div>
   </div>
-  <p class="abs st line" data-step="2" style="--d:900;left:90px;top:620px;width:760px;font-size:38px">Same water. Same week. <span style="color:#f3c97e">Ten times the price.</span></p>
+  <p class="abs st line" data-step="2" style="--d:900;left:90px;top:680px;width:760px;font-size:38px">Same water. Same week. <span style="color:#f3c97e">Ten times the price.</span></p>
 </section>
 
-<!-- 2 RESEARCH QUESTION -->
+<!-- 2 TITLE -->
 <section class="slide">
-  <aside class="notes">My name is Sarah Alblawi, and this is my research. My question is: who decides how risky Saudi sea routes are, and can Saudi Arabia have its own say?</aside>
   <h1 class="abs a" style="--d:0;left:90px;top:150px;width:780px;font-size:64px;font-weight:800;line-height:1.04;letter-spacing:-.035em">Marine War-Risk Insurance in Saudi Arabia</h1>
   <h2 class="abs a" style="--d:150;left:90px;top:300px;width:780px;font-size:44px;font-weight:800;color:var(--ocean);letter-spacing:-.02em">Who Decides the Risk?</h2>
   <p class="abs a" style="--d:300;left:90px;top:372px;font-size:22px;font-weight:600;color:var(--ink)">Sarah Alblawi · RES400</p>
@@ -238,188 +234,227 @@ body.shownotes #notesPanel{display:block}
   </div>
 </section>
 
-<!-- 3 METHOD -->
+<!-- 3 OUTLINE -->
 <section class="slide">
-  <aside class="notes">I used academic studies, official reports and industry news. And I interviewed five shipping and insurance companies face to face, at the Saudi Marine Logistics Congress.</aside>
+  <h2 class="t a">Outline</h2>
+  <div class="body">
+    <div class="abs a" style="--d:100;left:0;right:0;top:40px;border-top:3px dashed var(--sea)"></div>
+    <div class="row abs" style="left:0;right:0;top:0">
+      <div class="f1" style="text-align:center"><div class="num a" style="--d:200;margin:20px auto 0">1</div></div>
+      <div class="f1" style="text-align:center"><div class="num a" style="--d:300;margin:20px auto 0">2</div></div>
+      <div class="f1" style="text-align:center"><div class="num a" style="--d:400;margin:20px auto 0;background:var(--sand)">3</div></div>
+      <div class="f1" style="text-align:center"><div class="num a" style="--d:500;margin:20px auto 0">4</div></div>
+      <div class="f1" style="text-align:center"><div class="num a" style="--d:600;margin:20px auto 0">5</div></div>
+    </div>
+    <div class="row abs" style="left:0;right:0;top:110px;height:330px">
+      <div class="card f1" data-c="0"><svg class="i24 a" style="--d:500" viewBox="0 0 24 24"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7z"/></svg><h3 class="a" style="--d:550;margin-top:16px">How war insurance works</h3></div>
+      <div class="card f1" data-c="1"><svg class="i24 a" style="--d:650" viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18M7 15h4"/></svg><h3 class="a" style="--d:700;margin-top:16px">Who pays</h3></div>
+      <div class="card f1" data-c="2" data-cm="card dark"><svg class="i24 a" style="--d:800;stroke:#fff" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16v.5"/></svg><h3 class="a" style="--d:850;margin-top:16px;color:#fff">Who decides the risk</h3></div>
+      <div class="card f1" data-c="3"><svg class="i24 a" style="--d:950" viewBox="0 0 24 24"><path d="M4 20V10l8-6 8 6v10z"/><path d="M10 20v-6h4v6"/></svg><h3 class="a" style="--d:1000;margin-top:16px">What it means for Saudi Arabia</h3></div>
+      <div class="card f1" data-c="4"><svg class="i24 a" style="--d:1100" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg><h3 class="a" style="--d:1150;margin-top:16px">The way forward</h3></div>
+    </div>
+  </div>
+</section>
+
+<!-- 4 METHOD -->
+<section class="slide">
   <h2 class="t a">How I did my research</h2>
   <div class="body">
-    <div class="row" style="height:270px;margin-top:20px">
+    <p class="a lbl" style="--d:100;margin-bottom:12px">Two kinds of sources, each checked for strength before use</p>
+    <div class="row" style="height:270px">
       <div class="card f1 col" data-c="0" style="gap:10px"><div class="ico a" style="--d:400"><svg viewBox="0 0 24 24"><path d="M4 5h7a3 3 0 0 1 3 3v12a2 2 0 0 0-2-2H4zM20 5h-4a2 2 0 0 0-2 2"/></svg></div><h3 class="a" style="--d:450">Academic studies</h3><p class="a" style="--d:500">Google Scholar and journals</p></div>
-      <div class="card f1 col" data-c="1" style="gap:10px"><div class="ico a" style="--d:550"><svg viewBox="0 0 24 24"><path d="M6 3h9l4 4v14H6z"/><path d="M9 12h7M9 16h7"/></svg></div><h3 class="a" style="--d:600">Official reports</h3><p class="a" style="--d:650">Insurance market rules, Saudi Insurance Authority reports</p></div>
+      <div class="card f1 col" data-c="1" style="gap:10px"><div class="ico a" style="--d:550"><svg viewBox="0 0 24 24"><path d="M6 3h9l4 4v14H6z"/><path d="M9 12h7M9 16h7"/></svg></div><h3 class="a" style="--d:600">Official papers</h3><p class="a" style="--d:650">Insurance market rules, Saudi Insurance Authority reports</p></div>
       <div class="card f1 col" data-c="2" style="gap:10px"><div class="ico a" style="--d:700"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="15" rx="2"/><path d="M7 9h6M7 13h10M7 16h10"/></svg></div><h3 class="a" style="--d:750">Industry news</h3><p class="a" style="--d:800">Reuters, Lloyd's List, insurance press</p></div>
       <div class="card f1 col inv" data-c="3" data-cm="card dark" style="gap:10px"><div class="ico a" style="--d:850"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3 20c0-3.5 2.7-6 6-6s6 2.5 6 6M15 14.5c3 0 5 2 5 5"/></svg></div><h3 class="a" style="--d:900">5 face-to-face interviews</h3><p class="a" style="--d:950">Saudi Marine Logistics Congress, October 2026</p></div>
     </div>
-    <p class="a lbl" style="--d:1000;margin:28px 0 12px">Five shipping and insurance companies</p>
+    <p class="a lbl" style="--d:1000;margin:28px 0 12px">The five companies I interviewed, all asked the same questions</p>
     <div class="row a" style="--d:1100;flex-wrap:wrap;gap:12px">
-      <span class="pill">Global container line</span><span class="pill">Saudi shipping company</span><span class="pill">Freight forwarder</span><span class="pill">Offshore vessel company</span><span class="pill">Saudi insurer</span>
+      <span class="pill"><svg class="i24" style="width:22px;height:22px" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg>Global container line</span>
+      <span class="pill"><svg class="i24" style="width:22px;height:22px" viewBox="0 0 24 24"><path d="M3 15h18l-2 4H5zM6 15V9h9v6M15 11h3v4"/></svg>Saudi shipping company</span>
+      <span class="pill"><svg class="i24" style="width:22px;height:22px" viewBox="0 0 24 24"><rect x="3" y="8" width="18" height="11" rx="1"/><path d="M8 8V5h8v3"/></svg>Freight forwarder</span>
+      <span class="pill"><svg class="i24" style="width:22px;height:22px" viewBox="0 0 24 24"><path d="M12 3v10M7 8h10M3 17c3 2 6 2 9 0s6-2 9 0"/></svg>Offshore vessel company</span>
+      <span class="pill"><svg class="i24" style="width:22px;height:22px" viewBox="0 0 24 24"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7z"/></svg>Saudi insurer</span>
     </div>
   </div>
 </section>
 
-<!-- 4 PRICES ARE RISING -->
+<!-- 5 HOW WAR INSURANCE WORKS -->
 <section class="slide">
-  <aside class="notes">With the recent geopolitical challenges Saudi Arabia is facing, insurance prices for ships are going up. A ship has three main types of insurance. The first covers the ship itself. It is called hull and machinery. The second covers damage the ship causes to others. It is called protection and indemnity. And the third is war insurance. Normal insurance does not cover war. So war has its own insurance. A ship pays a normal price for the year. Then every time it enters an area on a danger list, it pays an extra price for seven days. That is why war prices can jump in one week.</aside>
-  <h2 class="t a">Prices are rising</h2>
+  <h2 class="t a">How war insurance works</h2>
   <div class="body">
-    <p class="a" style="--d:100;font-size:20px;margin-bottom:14px">A ship has three main types of insurance</p>
-    <div class="row" style="height:140px">
-      <div class="card f1 row" data-c="0" style="align-items:center;gap:16px"><div class="ico a" style="--d:400"><svg viewBox="0 0 24 24"><path d="M3 15h18l-2 4H5zM6 15V9h9v6"/></svg></div><div><h3 class="a" style="--d:450">Hull &amp; machinery</h3><p class="a" style="--d:500">covers the ship itself</p></div></div>
-      <div class="card f1 row" data-c="1" style="align-items:center;gap:16px"><div class="ico a" style="--d:550"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-3.5 2.7-6 6-6M15 13l6 6M21 13l-6 6"/></svg></div><div><h3 class="a" style="--d:600">Protection &amp; indemnity</h3><p class="a" style="--d:650">covers damage to others</p></div></div>
-      <div class="card f1 row inv" data-c="2" data-cm="card dark" style="align-items:center;gap:16px"><div class="ico a" style="--d:700"><svg viewBox="0 0 24 24"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7z"/></svg></div><div><h3 class="a" style="--d:750">War insurance</h3><p class="a" style="--d:800">its own insurance</p></div></div>
+    <div class="row" style="height:170px">
+      <div class="card f1 row" data-c="0" style="align-items:center;gap:16px"><div class="ico a" style="--d:400"><svg viewBox="0 0 24 24"><path d="M3 15h18l-2 4H5zM6 15V9h9v6"/></svg></div><div><h3 class="a" style="--d:450">Hull</h3><p class="a" style="--d:500">covers the ship</p></div></div>
+      <div class="card f1 row" data-c="1" style="align-items:center;gap:16px"><div class="ico a" style="--d:550"><svg viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="12" rx="1"/><path d="M7 7v12M11 7v12M15 7v12"/></svg></div><div><h3 class="a" style="--d:600">Cargo</h3><p class="a" style="--d:650">covers the goods</p></div></div>
+      <div class="card f1 row" data-c="2" style="align-items:center;gap:16px"><div class="ico a" style="--d:700"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-3.5 2.7-6 6-6M15 13l6 6M21 13l-6 6"/></svg></div><div><h3 class="a" style="--d:750">P&amp;I</h3><p class="a" style="--d:800">covers damage to others</p></div></div>
     </div>
-    <div class="a" style="--d:900;margin-top:16px;padding:14px 22px;border-radius:14px;background:#fbecea;color:var(--red);font-size:22px;font-weight:800">Normal insurance does not cover war, so war has its own insurance</div>
-    <div class="card a" style="--d:1000;margin-top:16px;height:270px;padding:18px 24px">
-      <div class="row" style="justify-content:space-between;align-items:baseline"><h4>What a ship pays for war cover over one year</h4><span class="src"><b style="color:var(--ocean)">━</b> normal price for the year &nbsp; <b style="color:var(--red)">▮</b> extra price, 7 days each time it enters a listed area</span></div>
-      <svg id="yearChart" viewBox="0 0 1360 220" style="width:100%;height:205px"></svg>
+    <div class="a" style="--d:900;margin-top:16px;padding:14px 22px;border-radius:14px;background:#fbecea;color:var(--red);font-size:22px;font-weight:800">War is not included in any of them → separate war insurance, since 1898</div>
+    <div class="card a" style="--d:1000;margin-top:16px;height:300px;padding:18px 24px">
+      <div class="row" style="justify-content:space-between;align-items:baseline"><h4>What a ship pays over one year</h4><span class="src"><b style="color:var(--ocean)">━</b> normal price for the year &nbsp; <b style="color:var(--red)">▮</b> extra war price, 7 days per trip into a listed zone</span></div>
+      <svg id="yearChart" viewBox="0 0 1360 220" style="width:100%;height:230px"></svg>
     </div>
   </div>
 </section>
 
-<!-- 5 THE PRICE MOVES DOWN THE CHAIN -->
+<!-- 6 WHO PAYS -->
 <section class="slide">
-  <aside class="notes">And they did jump. One week used to cost about 940 thousand riyals. Now it is over 11 million. That is about twelve times more. And this price does not stay with the ship owner. It moves down the chain: to the shipping lines, to the cargo owners, and finally to us. Up to 15,000 riyals more on one container.</aside>
-  <h2 class="t a">And they did jump</h2>
+  <h2 class="t a">Who pays the bill</h2>
   <div class="body">
-    <div class="row" style="height:240px">
-      <div class="card a" style="--d:200;flex:1.6">
-        <h4>One week of war insurance, $100M ship</h4>
-        <div style="margin-top:26px">
-          <div class="hb" style="grid-template-columns:160px 1fr 150px"><span class="l">Before</span><div class="bar"><i style="--w:8.3%;--c:var(--sea)"></i></div><span class="v">SAR 0.94M</span></div>
-          <div class="hb" style="grid-template-columns:160px 1fr 150px;margin-top:22px"><span class="l">Now</span><div class="bar"><i style="--w:100%;--c:var(--red);--d:250"></i></div><span class="v red">SAR 11.25M</span></div>
-        </div>
-      </div>
-      <div class="card a inv" style="--d:500;flex:1;background:var(--ocean);border:0;display:flex;flex-direction:column;justify-content:center">
-        <div class="big" style="font-size:96px">≈12×</div>
-        <p style="margin-top:8px;font-size:21px">more for the same week</p>
-      </div>
-    </div>
-    <p class="a lbl" style="--d:700;margin:28px 0 10px">The price moves down the chain</p>
-    <div class="chain a" style="--d:800">
+    <div class="chain a" style="--d:200">
+      <div class="node">Insurer</div><svg class="arr" viewBox="0 0 34 20"><path d="M2 10h28M22 3l8 7-8 7"/></svg>
       <div class="node">Ship owner</div><svg class="arr" viewBox="0 0 34 20"><path d="M2 10h28M22 3l8 7-8 7"/></svg>
-      <div class="node">Shipping lines</div><svg class="arr" viewBox="0 0 34 20"><path d="M2 10h28M22 3l8 7-8 7"/></svg>
-      <div class="node">Cargo owners</div><svg class="arr" viewBox="0 0 34 20"><path d="M2 10h28M22 3l8 7-8 7"/></svg>
+      <div class="node">Company renting the ship</div><svg class="arr" viewBox="0 0 34 20"><path d="M2 10h28M22 3l8 7-8 7"/></svg>
+      <div class="node">Shipping line</div><svg class="arr" viewBox="0 0 34 20"><path d="M2 10h28M22 3l8 7-8 7"/></svg>
+      <div class="node">Cargo owner</div><svg class="arr" viewBox="0 0 34 20"><path d="M2 10h28M22 3l8 7-8 7"/></svg>
       <div class="node us">Us</div>
     </div>
-    <div class="row a" style="--d:1000;margin-top:22px;gap:20px;align-items:center;padding:16px 24px;border-radius:18px;background:#fbecea">
-      <svg class="i24" style="width:44px;height:44px;stroke:var(--red)" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="12" rx="1"/><path d="M7 7v12M11 7v12M15 7v12"/></svg>
-      <p style="font-size:24px;color:var(--ink);font-weight:700">Up to <b class="red">SAR 15,000</b> more on one container</p>
-    </div>
-  </div>
-</section>
-
-<!-- 6 WHY ARE PRICES CHANGING -->
-<section class="slide">
-  <aside class="notes">So who is setting these prices, and why are they changing? Is it oil prices? Is it the cost of running ships? Is there not enough money in the market? No. The money was there, about 3 billion dollars. [click] The price went up because of one thing: risk areas.</aside>
-  <h2 class="t a">Why are prices changing?</h2>
-  <div class="body">
-    <p class="a" style="--d:100;font-size:20px;margin-bottom:18px">So who is setting these prices, and why are they changing?</p>
-    <div class="row" style="height:300px">
-      <div class="card f1 col" data-c="0" style="gap:12px"><div class="ico a" style="--d:400"><svg viewBox="0 0 24 24"><path d="M12 3c3 5 6 8 6 12a6 6 0 0 1-12 0c0-4 3-7 6-12z"/></svg></div><h3 class="a" style="--d:450">Oil prices?</h3><p class="a" style="--d:500;font-size:24px;font-weight:800"><span class="x">✘</span><span class="red">No</span></p></div>
-      <div class="card f1 col" data-c="1" style="gap:12px"><div class="ico a" style="--d:550"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M5 19l2-2M17 7l2-2"/></svg></div><h3 class="a" style="--d:600">Cost of running ships?</h3><p class="a" style="--d:650;font-size:24px;font-weight:800"><span class="x">✘</span><span class="red">No</span></p></div>
-      <div class="card f1 col" data-c="2" style="gap:12px"><div class="ico a" style="--d:700"><svg viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18M7 15h4"/></svg></div><h3 class="a" style="--d:750">Not enough money?</h3><p class="a" style="--d:800;font-size:24px;font-weight:800"><span class="x">✘</span><span class="red">No</span></p><p class="a" style="--d:850">About <b style="color:var(--ink)">$3 billion</b> was there</p></div>
-      <div class="card f1 col inv st" data-step="1" data-c="3" data-cm="card dark" style="gap:12px"><div class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><path d="M12 12l6-6"/></svg></div><h3>Risk areas</h3><p style="font-size:24px;font-weight:800;color:#fff">✓ Yes</p></div>
-    </div>
-    <p class="st" data-step="1" style="--d:400;margin-top:30px;font-size:30px;font-weight:800;color:var(--ink)">The price went up because of one thing: <span style="color:var(--ocean)">risk areas.</span></p>
-  </div>
-</section>
-
-<!-- 7 WHO DRAWS THE RISK MAP -->
-<section class="slide">
-  <aside class="notes">So what are these risk areas, and who sets them? [pause, click] They are set by the Joint War Committee, in London. It is not a government. It is a group of insurance companies, advised by a private security company. It publishes a list of dangerous areas, and it has done this for decades. [click] And this is the main question that came to my mind when I found out. On what criteria do they decide? They are far away. They don't see our ports. They don't see our daily operations. And we don't know their method. No model. No scores. No reasons. No way to object. They list whole countries, even ports that are safe. The list is called "only advice". But insurance contracts point to it, so everyone follows it. It has been in the market for so long, and there is nothing else.</aside>
-  <div class="abs" data-hide="1" style="left:0;right:0;top:120px;transition:opacity .5s"><div class="huge a">?</div><p class="a" style="--d:200;text-align:center;font-size:30px;font-weight:700;color:var(--ink)">Who sets the risk areas?</p></div>
-  <div class="st" data-step="1"><h2 class="t">The Joint War Committee · London</h2></div>
-  <div class="body">
-    <div class="row st" data-step="1" style="--d:150;height:140px">
-      <div class="card f1"><h3>Not a government</h3><p>A group of insurance companies</p></div>
-      <div class="card f1"><h3>Advised by a private firm</h3><p>A private security company</p></div>
-      <div class="card f1"><h3>Publishes a list</h3><p>Of dangerous areas, for decades</p></div>
-    </div>
-    <div class="row st" data-step="2" style="margin-top:20px;gap:22px;height:390px">
-      <div class="card" style="flex:1;padding:16px 22px;text-align:center">
-        <h4>On what criteria do they decide?</h4>
-        <svg viewBox="0 0 560 300" style="width:100%;height:300px">
-          <g transform="translate(280 150)">
-            <path d="M-90-45L0-90L90-45L0 0Z" fill="#2b3644"/><path d="M-90-45L0 0V105L-90 60Z" fill="#141c26"/><path d="M90-45L0 0V105L90 60Z" fill="#1f2935"/>
-            <text x="0" y="-36" text-anchor="middle" fill="#fff" font-size="18" font-weight="800" font-family="Manrope">JWC list</text>
-          </g>
-          <g font-family="Manrope" font-size="22" font-weight="700" fill="#0B2545">
-            <text x="40" y="50"><tspan fill="#C2453A">✘</tspan> Model</text><text x="400" y="50"><tspan fill="#C2453A">✘</tspan> Scores</text>
-            <text x="30" y="285"><tspan fill="#C2453A">✘</tspan> Reasons</text><text x="350" y="285"><tspan fill="#C2453A">✘</tspan> Way to object</text>
-          </g>
-          <g stroke="#C2D9EE" stroke-width="2" stroke-dasharray="5 6"><path d="M120 60L200 110M440 60L360 110M120 262L200 210M420 262L360 210"/></g>
-        </svg>
-      </div>
-      <div class="col" style="flex:1;gap:14px">
-        <div class="card row" style="gap:16px;align-items:center;padding:16px 22px"><div class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="10" r="3"/><path d="M12 21s-7-6-7-11a7 7 0 0 1 14 0c0 5-7 11-7 11z"/></svg></div><div><h3>Far away</h3><p>They don't see our ports or our daily operations.</p></div></div>
-        <div class="card row" style="gap:16px;align-items:center;padding:16px 22px"><div class="ico"><svg viewBox="0 0 24 24"><path d="M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2z"/><path d="M9 4v14M15 6v14"/></svg></div><div><h3>Whole countries listed</h3><p>Even ports that are safe.</p></div></div>
-        <div class="card row" style="gap:16px;align-items:center;padding:16px 22px;border-color:var(--sand)"><div class="ico"><svg viewBox="0 0 24 24"><path d="M6 3h9l4 4v14H6z"/><path d="M9 12h7M9 16h7"/></svg></div><div><h3>"Only advice"</h3><p>But contracts point to it, so everyone follows it. There is nothing else.</p></div></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- 8 HARD TO FIGHT -->
-<section class="slide">
-  <aside class="notes">And it is very hard to fight. Countries have tried. Sri Lanka had to pay a 50-million-dollar guarantee. Pakistan had to guarantee its own ships. The Strait of Malacca was removed from the list, but only after the countries brought their own evidence.</aside>
-  <h2 class="t a">You can't fight it easily</h2>
-  <div class="body">
-    <div class="row" style="height:340px">
-      <div class="card f1 col" data-c="0" style="gap:10px"><span class="lbl a" style="--d:400">2001</span><h3 class="a" style="--d:450">Sri Lanka</h3><p class="a" style="--d:500">Had to pay a guarantee to keep ships covered.</p><div class="a" style="--d:550;margin-top:auto"><div class="mid red">$50M</div><p>guarantee</p></div></div>
-      <div class="card f1 col" data-c="1" style="gap:10px"><span class="lbl a" style="--d:600">2001</span><h3 class="a" style="--d:650">Pakistan</h3><p class="a" style="--d:700">Had to guarantee its own ships.</p><div class="a" style="--d:750;margin-top:auto"><div class="mid red">Self-guarantee</div><p>the country paid the risk</p></div></div>
-      <div class="card f1 col inv" data-c="2" data-cm="card dark" style="gap:10px"><span class="lbl a" style="--d:800;color:#f3c97e">2005–2006</span><h3 class="a" style="--d:850">Strait of Malacca</h3><p class="a" style="--d:900">Removed from the list, but only after the countries brought their own evidence.</p><div class="a" style="--d:950;margin-top:auto"><div class="mid" style="color:#fff">Removed ✓</div><p>with their own evidence</p></div></div>
-    </div>
-    <div class="a tint" style="--d:1150;margin-top:24px;padding:18px 26px"><p style="color:var(--ink);font-weight:800;font-size:24px">The list only changed when a country brought its own evidence.</p></div>
-  </div>
-</section>
-
-<!-- 9 SAUDI ARABIA IS LISTED -->
-<section class="slide">
-  <aside class="notes">On 29 July 2026, the committee changed Saudi Arabia's listing. The list is the door. No list, no extra price. In the same water, Saudi ships paid ten times more. The price followed the flag, not only the danger. [click] And Saudi Arabia had no evidence of its own to fight back. London insurers stopped covering Saudi ships in the Red Sea. 80% of Saudi reinsurance goes abroad. And two of the companies I interviewed did not even know Saudi marine insurers exist.</aside>
-  <h2 class="t a">Saudi Arabia is listed</h2>
-  <div class="body">
-    <div class="row" style="height:220px">
-      <div class="card a" style="--d:200;flex:1">
-        <span class="lbl red">29 July 2026</span>
-        <h3 style="margin-top:6px">The committee changed Saudi Arabia's listing</h3>
-        <div class="row" style="gap:10px;margin-top:18px;align-items:center">
-          <span class="pill" style="background:var(--ocean);color:#fff;border-color:var(--ocean)">The list is the door</span>
-          <p style="font-weight:800;color:var(--ink)">No list, no extra price.</p>
+    <p class="a src" style="--d:300;margin-top:8px">Shipping contracts make the company renting the ship pay the extra war price back.</p>
+    <div class="row" style="margin-top:22px;height:330px">
+      <div class="card a" style="--d:500;flex:1.4">
+        <h4>Extra charge added to each container</h4>
+        <div style="margin-top:28px">
+          <div class="hb" style="grid-template-columns:240px 1fr 150px"><span class="l">Hapag-Lloyd<br><small style="color:var(--mute)">standard container to the Gulf</small></span><div class="bar"><i style="--w:37.5%;--c:var(--sea)"></i></div><span class="v">SAR 5,625</span></div>
+          <div class="hb" style="grid-template-columns:240px 1fr 150px;margin-top:24px"><span class="l">CMA CGM<br><small style="color:var(--mute)">special containers, up to</small></span><div class="bar"><i style="--w:100%;--c:var(--red);--d:250"></i></div><span class="v">SAR 15,000</span></div>
         </div>
       </div>
-      <div class="card a" style="--d:400;flex:1.1">
-        <h4>Same water, same week</h4>
-        <div class="hb" style="grid-template-columns:170px 1fr 70px;margin-top:14px"><span class="l">No Saudi link</span><div class="bar"><i style="--w:10%;--c:var(--sea)"></i></div><span class="v">0.3%</span></div>
-        <div class="hb" style="grid-template-columns:170px 1fr 70px"><span class="l">Saudi ships</span><div class="bar"><i style="--w:100%;--c:var(--red);--d:200"></i></div><span class="v red">3%</span></div>
-        <p style="margin-top:8px;font-weight:700;color:var(--ink)">The price followed the flag, not only the danger.</p>
+      <div class="card a inv" style="--d:700;flex:1;background:var(--ocean);border:0">
+        <h4 style="color:#f3c97e">Money was not missing</h4>
+        <div class="big" style="margin-top:18px;font-size:64px">$2.5–3B</div>
+        <p style="margin-top:8px">still ready to insure ships, according to Marsh</p>
+        <p style="margin-top:18px;color:#fff;font-weight:700;font-size:21px">The price rose because of how someone judged the risk.</p>
       </div>
-    </div>
-    <h4 class="st" data-step="1" style="margin:22px 0 12px;font-size:20px">And Saudi Arabia had no evidence of its own to fight back</h4>
-    <div class="row st" data-step="1" style="height:250px">
-      <div class="card f1 col" data-c="0" style="gap:10px;justify-content:center"><h3>London stopped covering Saudi ships</h3><p>in the Red Sea</p></div>
-      <div class="card f1 row" data-c="1" style="gap:14px;align-items:center">
-        <svg style="width:150px;height:150px;flex:none" viewBox="0 0 120 120"><circle cx="60" cy="60" r="46" fill="none" stroke="#DDEBF7" stroke-width="18"/><circle class="donut" cx="60" cy="60" r="46" fill="none" stroke="#C2453A" stroke-width="18" stroke-dasharray="289" stroke-dashoffset="289" style="--o:57.8" transform="rotate(-90 60 60)"/><text x="60" y="68" text-anchor="middle" font-family="Manrope" font-weight="800" font-size="26" fill="#0B2545">80%</text></svg>
-        <div><h3>Reinsurance goes abroad</h3><p>80% of Saudi reinsurance</p></div></div>
-      <div class="card f1 col" data-c="2" style="gap:10px"><div class="row" style="gap:6px">
-          <svg class="i24" style="width:38px;height:38px;stroke:var(--red)" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg><svg class="i24" style="width:38px;height:38px;stroke:var(--red)" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg><svg class="i24" style="width:38px;height:38px;stroke:var(--pale)" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg><svg class="i24" style="width:38px;height:38px;stroke:var(--pale)" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg><svg class="i24" style="width:38px;height:38px;stroke:var(--pale)" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg>
-        </div><h3>2 of 5 companies</h3><p>did not know Saudi marine insurers exist</p></div>
     </div>
   </div>
 </section>
 
-<!-- 10 ROUTES -->
+<!-- 7 JWC REVEAL -->
 <section class="slide">
-  <aside class="notes">So companies changed their routes. I asked each company: did insurance prices make you change your route? One changed twice. One did it once and said never again, too expensive. [click] In August, six Saudi supertankers sailed all the way around Africa. [click] When ships change routes, ports lose cargo. In 2024, King Abdullah Port lost 83%. And Vision 2030 wants logistics to reach 10% of our economy. A logistics hub needs ships to come.</aside>
+  <div class="abs" data-hide="1" style="left:0;right:0;top:120px;transition:opacity .5s"><div class="huge a">?</div><p class="a" style="--d:200;text-align:center;font-size:30px;font-weight:700;color:var(--ink)">Who draws the risk map?</p></div>
+  <div class="st" data-step="1">
+    <h2 class="t">The Joint War Committee (JWC) · London</h2>
+  </div>
+  <div class="body">
+    <div class="row st" data-step="1" style="--d:150;height:170px">
+      <div class="card f1"><h3>Insurance companies</h3><p>Underwriters from two London groups. Not a government, not a regulator.</p></div>
+      <div class="card f1"><h3>Advised by a private firm</h3><p>Herminius, a security company. The JWC collects no information itself.</p></div>
+      <div class="card f1"><h3>Meets about 4 times a year</h3><p>Decides by agreement, then publishes a list of listed areas.</p></div>
+      <div class="card f1" style="border-color:var(--sand)"><h3>"Only advice"</h3><p>But insurance contracts point to it, so everyone follows it.</p></div>
+    </div>
+    <div class="row st" data-step="2" style="margin-top:22px;gap:22px">
+      <div class="card" style="flex:1.5;padding:18px 26px">
+        <h4>A long, hard-to-check history</h4>
+        <div class="tl" style="margin-top:6px">
+          <div class="ax"></div>
+          <div class="ev" style="left:10%"><div class="d">WWII</div><div class="dot"></div><p>Origins go back at least this far</p></div>
+          <div class="ev" style="left:36%"><div class="d">2006</div><div class="dot"></div><p>Archives lost in a London fire</p></div>
+          <div class="ev" style="left:63%"><div class="d">June 2025</div><div class="dot"></div><p>Adviser names Saudi Arabia among 9 rising-risk areas</p></div>
+          <div class="ev" style="left:89%"><div class="d" style="color:var(--red)">29 July 2026</div><div class="dot r"></div><p>Saudi Arabia's listing changed</p></div>
+        </div>
+      </div>
+      <div class="card" style="flex:1;padding:18px 26px">
+        <h4>The list is the door</h4>
+        <div class="col" style="gap:8px;margin-top:10px">
+          <div class="row" style="gap:10px;align-items:center"><span class="num" style="width:30px;height:30px;font-size:14px">1</span><p style="color:var(--ink)">Area is on the list</p></div>
+          <div class="row" style="gap:10px;align-items:center"><span class="num" style="width:30px;height:30px;font-size:14px">2</span><p style="color:var(--ink)">Ship enters it, owner tells insurer</p></div>
+          <div class="row" style="gap:10px;align-items:center"><span class="num" style="width:30px;height:30px;font-size:14px;background:var(--red)">3</span><p style="color:var(--ink)">Extra price can start (set by contract)</p></div>
+        </div>
+        <p style="margin-top:10px;font-weight:800;color:var(--ink)">No list, no extra price.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 8 BLACK BOX -->
+<section class="slide">
+  <h2 class="t a">The black box</h2>
+  <div class="body">
+    <div class="abs a" style="--d:200;left:0;top:10px;width:560px;height:520px">
+      <svg viewBox="0 0 560 520" style="width:100%;height:100%">
+        <g transform="translate(280 270)">
+          <path d="M-120-60L0-120L120-60L0 0Z" fill="#2b3644"/><path d="M-120-60L0 0V140L-120 80Z" fill="#141c26"/><path d="M120-60L0 0V140L120 80Z" fill="#1f2935"/>
+          <text x="0" y="-48" text-anchor="middle" fill="#fff" font-size="20" font-weight="800" font-family="Manrope">JWC list</text>
+        </g>
+        <g font-family="Manrope" font-size="22" font-weight="700" fill="#0B2545">
+          <text x="40" y="60"><tspan fill="#C2453A">✘</tspan> Model</text><text x="390" y="60"><tspan fill="#C2453A">✘</tspan> Scores</text>
+          <text x="30" y="480"><tspan fill="#C2453A">✘</tspan> Reasons</text><text x="340" y="480"><tspan fill="#C2453A">✘</tspan> Way to object</text>
+        </g>
+        <g stroke="#C2D9EE" stroke-width="2" stroke-dasharray="5 6"><path d="M110 70L190 180M450 70L370 180M110 455L190 360M430 455L370 360"/></g>
+      </svg>
+      <p style="text-align:center;margin-top:-20px">Nothing is published. Briefings are for full members only.</p>
+    </div>
+    <div class="abs col" style="left:600px;top:0;width:820px;gap:16px">
+      <div class="card a row" style="--d:500;gap:20px;align-items:center;padding:16px 22px">
+        <svg viewBox="0 0 200 110" style="width:200px;height:110px;flex:none"><path d="M10 100C40 70 60 80 80 50S140 20 190 10V100Z" fill="#e9dcc4"/><path d="M10 100C40 70 60 80 80 50S140 20 190 10" fill="none" stroke="#C2453A" stroke-width="22" stroke-opacity=".25"/><circle cx="62" cy="76" r="6" fill="#145A93"/><circle cx="120" cy="36" r="6" fill="#145A93"/><circle cx="165" cy="18" r="6" fill="#1f8a5b"/><text x="150" y="60" font-size="12" font-family="Manrope" fill="#4E6073">safe port</text></svg>
+        <div><h3>1. Whole countries are listed</h3><p>Every port and the sea 12 nautical miles from the coast, even a port that is safe.</p></div>
+      </div>
+      <div class="card a row" style="--d:700;gap:20px;align-items:center;padding:16px 22px">
+        <svg viewBox="0 0 200 110" style="width:200px;height:110px;flex:none"><rect x="40" y="20" width="110" height="70" rx="6" fill="#C2453A" fill-opacity=".12" stroke="#C2453A" stroke-dasharray="6 5"/><text x="95" y="60" text-anchor="middle" font-size="13" font-family="Manrope" fill="#C2453A">listed area</text><g fill="#C2453A"><circle cx="20" cy="40" r="6"/><circle cx="175" cy="80" r="6"/><circle cx="170" cy="25" r="6"/><circle cx="90" cy="102" r="6"/></g></svg>
+        <div><h3>2. Lines are fixed, danger moves</h3><p>Serious attacks also happen outside the listed areas.</p></div>
+      </div>
+      <div class="card a" style="--d:900;padding:16px 22px">
+        <h3>3. Same water, different price</h3>
+        <div class="hb" style="grid-template-columns:220px 1fr 90px;margin-top:8px"><span class="l">No Saudi link</span><div class="bar"><i style="--w:10%;--c:var(--sea)"></i></div><span class="v">0.3%</span></div>
+        <div class="hb" style="grid-template-columns:220px 1fr 90px"><span class="l">Saudi ships</span><div class="bar"><i style="--w:100%;--c:var(--red);--d:200"></i></div><span class="v red">3%</span></div>
+        <p>The price followed the flag, not only the zone.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 9 COUNTRIES THAT FOUGHT -->
+<section class="slide">
+  <h2 class="t a">The countries that fought the list</h2>
+  <div class="body">
+    <div class="row" style="height:330px">
+      <div class="card f1 col" data-c="0" style="gap:10px"><span class="lbl a" style="--d:400">2001</span><h3 class="a" style="--d:450">Sri Lanka</h3><p class="a" style="--d:500">After an attack on its airport, the government met the insurers in London within days.</p><div class="a" style="--d:550;margin-top:auto"><div class="mid red">$50M</div><p>guarantee paid to cover ships</p></div></div>
+      <div class="card f1 col" data-c="1" style="gap:10px"><span class="lbl a" style="--d:600">2001</span><h3 class="a" style="--d:650">Pakistan</h3><p class="a" style="--d:700">Called the extra prices unfair and asked to meet Lloyd's. Answer: prices rose everywhere after 9/11.</p><div class="a" style="--d:750;margin-top:auto"><div class="mid red">Self-guarantee</div><p>Pakistan guaranteed the ships itself</p></div></div>
+      <div class="card f1 col inv" data-c="2" data-cm="card dark" style="gap:10px"><span class="lbl a" style="--d:800;color:#f3c97e">2005–2006</span><h3 class="a" style="--d:850">Strait of Malacca</h3><p class="a" style="--d:900">Malaysia, Singapore and Indonesia objected. Singapore paid for an outside study; the three added navy patrols.</p><div class="a" style="--d:950;margin-top:auto"><div class="mid" style="color:#fff">Removed ✓</div><p>taken off the list in 2006</p></div></div>
+    </div>
+    <div class="tl a" style="--d:1100;margin-top:18px;height:70px">
+      <div class="ax" style="top:20px"></div>
+      <div class="ev" style="left:8%"><div class="dot" style="margin-top:11px"></div></div><div class="ev" style="left:30%"><div class="dot" style="margin-top:11px"></div></div>
+      <div class="ev" style="left:50%"><div class="dot" style="margin-top:11px;background:#1f8a5b;box-shadow:0 0 0 2px #1f8a5b"></div></div>
+      <div class="ev" style="left:92%"><div class="dot r" style="margin-top:11px"></div></div>
+    </div>
+    <div class="row a" style="--d:1200;gap:18px;align-items:stretch">
+      <div class="tint f1" style="padding:16px 22px"><p style="color:var(--ink);font-weight:700;font-size:20px">The list can change, but only when a country brings evidence. While it argues, its trade pays.</p></div>
+      <div class="f1" style="padding:16px 22px;border-radius:22px;background:#fbecea"><p style="color:var(--red);font-weight:800;font-size:20px">2026: no public objection from any Gulf country found. Saudi Arabia had no evidence of its own ready.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 10 WHY KSA COULD NOT STOP IT -->
+<section class="slide">
+  <h2 class="t a">Why Saudi Arabia could not stop it</h2>
+  <div class="body">
+    <div class="row" style="height:520px">
+      <div class="card f1 col" data-c="0" style="gap:12px"><div class="num a" style="--d:400">1</div><h3 class="a" style="--d:450">London stopped covering Saudi ships</h3><p class="a" style="--d:500">In late July, top London war insurers stopped covering Saudi ships in the Red Sea completely.</p>
+        <div class="a" style="--d:550;margin-top:auto;padding:14px 16px;border-radius:14px;background:#f5f9fc"><p style="color:var(--ink)">Saudi insurance rules don't set war prices. They leave war out unless agreed separately.</p></div></div>
+      <div class="card f1 col" data-c="1" style="gap:12px;align-items:flex-start"><div class="num a" style="--d:600">2</div><h3 class="a" style="--d:650">80% of reinsurance goes abroad</h3>
+        <svg class="a" style="--d:700;width:220px;height:220px;align-self:center" viewBox="0 0 120 120"><circle cx="60" cy="60" r="46" fill="none" stroke="#DDEBF7" stroke-width="18"/><circle class="donut" cx="60" cy="60" r="46" fill="none" stroke="#C2453A" stroke-width="18" stroke-dasharray="289" stroke-dashoffset="289" style="--o:57.8" transform="rotate(-90 60 60)"/><text x="60" y="58" text-anchor="middle" font-family="Manrope" font-weight="800" font-size="24" fill="#0B2545">80%</text><text x="60" y="76" text-anchor="middle" font-family="Manrope" font-size="9" fill="#4E6073">abroad, 2025</text></svg>
+        <p class="a" style="--d:750">Even Saudi Re, the main Saudi reinsurer, is buying a share in a Lloyd's company in London.</p></div>
+      <div class="card f1 col" data-c="2" style="gap:12px"><div class="num a" style="--d:800">3</div><h3 class="a" style="--d:850">Shippers insure abroad</h3>
+        <p class="q a" style="--d:900">We didn't know Saudi marine insurers exist.</p>
+        <div class="a" style="--d:950;margin-top:auto"><div class="row" style="gap:10px">
+          <svg class="i24" style="width:42px;height:42px;stroke:var(--red)" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg><svg class="i24" style="width:42px;height:42px;stroke:var(--red)" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg><svg class="i24" style="width:42px;height:42px;stroke:var(--pale)" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg><svg class="i24" style="width:42px;height:42px;stroke:var(--pale)" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg><svg class="i24" style="width:42px;height:42px;stroke:var(--pale)" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg>
+        </div><p style="margin-top:6px">2 of the 5 companies I interviewed insure abroad, and did not know</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 11 ROUTES -->
+<section class="slide">
   <h2 class="t a">Ships changed their routes</h2>
   <div class="body">
-    <p class="a lbl" style="--d:100;margin-bottom:10px">Did insurance prices make you change your route?</p>
-    <div class="row a" style="--d:250;height:110px">
-      <div class="card f1"><p class="q">We changed route twice.</p></div>
-      <div class="card f1"><p class="q">Once. Never again, too expensive.</p></div>
+    <p class="a lbl" style="--d:100;margin-bottom:10px">I asked each company: did insurance prices make you change your route?</p>
+    <div class="row a" style="--d:250;height:140px">
+      <div class="card f1"><p class="q">We changed route twice.</p><p class="src" style="margin-top:6px">Saudi shipping company</p></div>
+      <div class="card f1"><p class="q">Once. Never again, too expensive.</p><p class="src" style="margin-top:6px">Freight forwarder</p></div>
+      <div class="card f1"><p class="q">Our contract didn't cover the longer route.</p><p class="src" style="margin-top:6px">Offshore company (the black ship)</p></div>
     </div>
-    <div class="row" style="margin-top:18px;height:410px">
-      <div class="card st" data-step="1" style="flex:1.1;padding:14px 20px">
+    <div class="row" style="margin-top:18px;height:380px">
+      <div class="card st" data-step="1" style="flex:1;padding:14px 20px">
         <h4>August 2026: six Saudi supertankers sailed around Africa</h4>
-        <svg viewBox="0 0 640 300" style="width:100%;height:320px">
+        <svg viewBox="0 0 640 300" style="width:100%;height:300px">
           <path d="M150 60L235 52L268 92L296 120L322 150L330 200L300 246L262 280L222 284L200 240L178 180L140 150L112 118Z" fill="#e9dcc4"/>
           <path d="M290 40L380 36L420 70L430 110L392 132L352 118L324 86Z" fill="#e9dcc4"/>
           <path d="M460 30L620 30L620 120L520 110L470 90Z" fill="#e9dcc4"/>
@@ -432,206 +467,205 @@ body.shownotes #notesPanel{display:block}
         </svg>
         <p class="src">Simplified map, not to scale.</p>
       </div>
-      <div class="col st" data-step="2" style="flex:1;gap:18px">
-        <div class="card" style="padding:18px 24px">
-          <h4>When ships change routes, ports lose cargo</h4>
-          <div class="row" style="gap:16px;align-items:baseline;margin-top:10px"><div class="big red" style="font-size:72px">−83%</div><p style="color:var(--ink);font-weight:700">King Abdullah Port, 2024</p></div>
-          <div class="dv nost" style="grid-template-columns:0 minmax(0,1fr) 0 0;margin-top:6px"><span></span><div class="neg" style="border-right:0;justify-content:flex-start"><i style="--w:83%;border-radius:6px"></i></div><div></div><b></b></div>
+      <div class="card st" data-step="2" style="flex:1;padding:14px 22px">
+        <h4>When ships change routes, ports lose cargo (2024)</h4>
+        <div style="margin-top:14px">
+          <div class="dv"><span class="l">King Abdullah Port</span><div class="neg"><i style="--w:83%"></i></div><div class="pos"></div><b class="red">−83%</b></div>
+          <div class="dv"><span class="l">Jeddah</span><div class="neg"><i style="--w:33%;--d:150"></i></div><div class="pos"></div><b class="red">−33%</b></div>
+          <div class="dv"><span class="l">Dammam</span><div class="neg"></div><div class="pos"><i style="--w:43%;--d:300"></i></div><b class="ok">+43%</b></div>
+          <div class="dv"><span class="l">Suez Canal income</span><div class="neg"><i style="--w:60%;--d:450"></i></div><div class="pos"></div><b class="red">−60%+</b></div>
         </div>
-        <div class="card inv" style="padding:18px 24px;background:var(--ocean);border:0">
-          <div class="row" style="gap:16px;align-items:baseline"><div class="big" style="font-size:64px">10%</div><p>Vision 2030 target: logistics share of our economy</p></div>
-          <p style="margin-top:8px;color:#fff;font-weight:800;font-size:22px">A logistics hub needs ships to come.</p>
+        <div class="row" style="margin-top:16px;gap:16px">
+          <div class="tint f1" style="padding:12px 16px"><div class="mid">331M t</div><p style="font-size:16px">moved by Saudi ports in 2024</p></div>
+          <div class="tint f1" style="padding:12px 16px"><div class="mid">10%</div><p style="font-size:16px">Vision 2030 target: logistics share of the economy</p></div>
         </div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- 11 POOL -->
+<!-- 12 POOL -->
 <section class="slide">
-  <aside class="notes">Saudi Arabia reacted in six weeks. In September, it approved a national insurance pool, where many insurers share one big risk. That is a big step. But the pool gives us money, not information. We still look at the same London list.</aside>
-  <h2 class="t a">Saudi Arabia's response</h2>
+  <h2 class="t a">Saudi Arabia's answer: the insurance pool</h2>
   <div class="body">
     <div class="row" style="height:330px">
       <div class="card a" style="--d:200;flex:1;display:flex;gap:22px;align-items:center">
         <svg id="pool" viewBox="0 0 260 260" style="width:260px;height:260px;flex:none"></svg>
-        <div class="col" style="gap:10px"><h3>A national insurance pool</h3>
-          <p><b style="color:var(--ink)">September 2026:</b> approved</p>
-          <p>Many insurers share one big risk</p></div>
+        <div class="col" style="gap:10px"><h3>Many insurers share one big risk</h3>
+          <p><b style="color:var(--ink)">9 September 2026:</b> Cabinet approves the Saudi Marine War Risks Insurance Pool</p>
+          <p>Led by Saudi Re, under the Insurance Authority</p>
+          <p>Covers cargo by land, sea and air, the ships, and more</p></div>
       </div>
       <div class="card a" style="--d:400;flex:1">
-        <h4>Saudi Arabia reacted in six weeks</h4>
+        <h4>Six weeks of reacting to decisions made by others</h4>
         <div class="tl" style="margin-top:26px;height:180px">
           <div class="ax" style="background:linear-gradient(90deg,var(--red),var(--sand),var(--ocean))"></div>
           <div class="ev" style="left:7%;width:150px"><div class="d" style="color:var(--red)">29 Jul</div><div class="dot r"></div><p>List changed</p></div>
           <div class="ev" style="left:30%;width:150px"><div class="d" style="color:var(--red)">Late Jul</div><div class="dot r"></div><p>London stops cover</p></div>
           <div class="ev" style="left:60%;width:150px"><div class="d" style="color:var(--sand)">Aug</div><div class="dot" style="background:var(--sand);box-shadow:0 0 0 2px var(--sand)"></div><p>Tankers go around Africa</p></div>
-          <div class="ev" style="left:92%;width:150px"><div class="d">Sep</div><div class="dot"></div><p>Pool approved</p></div>
+          <div class="ev" style="left:92%;width:150px"><div class="d">9 Sep</div><div class="dot"></div><p>Saudi pool approved</p></div>
           <div class="abs" style="left:7%;right:8%;top:128px;height:22px;border:2px solid var(--mute);border-top:0;border-radius:0 0 10px 10px"></div>
           <p class="abs" style="left:0;right:0;top:154px;text-align:center;font-weight:800;color:var(--ink)">≈ 6 weeks</p>
         </div>
       </div>
     </div>
-    <div class="row a" style="--d:700;margin-top:20px;height:170px">
-      <div class="card f1" style="border-color:#bfe3cf"><h3 class="ok">✓ A big step</h3><p style="margin-top:8px;font-size:22px">The pool gives us money.</p></div>
-      <div class="card f1" style="border-color:#f0c9c4"><h3 class="red">✘ But not information</h3><p style="margin-top:8px;font-size:22px">We still look at the same London list.</p></div>
+    <div class="row a" style="--d:700;margin-top:20px;height:200px">
+      <div class="card f1" style="border-color:#bfe3cf"><h3 class="ok">✓ What the pool gives</h3><p style="margin-top:8px">Money, and a Saudi place to go when London says no. The Saudi insurer I interviewed said prices went down after it started (one company's view).</p></div>
+      <div class="card f1" style="border-color:#f0c9c4"><h3 class="red">✘ What it does not give</h3><p style="margin-top:8px">Information. It does not tell us how risky our routes really are. Its money and pricing are not public, and we still look at the same London list.</p></div>
     </div>
   </div>
 </section>
 
-<!-- 12 OTHER COUNTRIES -->
+<!-- 13 OTHER COUNTRIES -->
 <section class="slide">
-  <aside class="notes">Other countries did the same. The USA added 40 billion dollars. India added 1.5 billion. Every country added money.</aside>
   <h2 class="t a">What other countries did</h2>
   <div class="body">
-    <div class="row" style="height:340px;margin-top:20px">
-      <div class="card a" style="--d:200;flex:1.7">
-        <h4>Money added to cover war risk</h4>
-        <div style="margin-top:40px">
-          <div class="hb" style="grid-template-columns:120px 1fr 120px"><span class="l" style="font-size:22px">USA</span><div class="bar" style="height:40px;border-radius:20px"><i style="--w:100%;border-radius:20px"></i></div><span class="v" style="font-size:30px">$40B</span></div>
-          <div class="hb" style="grid-template-columns:120px 1fr 120px;margin-top:30px"><span class="l" style="font-size:22px">India</span><div class="bar" style="height:40px;border-radius:20px"><i style="--w:3.75%;--d:250;border-radius:20px"></i></div><span class="v" style="font-size:30px">$1.5B</span></div>
+    <div class="row" style="gap:24px">
+      <div class="a" style="--d:200;flex:1.75">
+        <table>
+          <thead><tr><th>Country</th><th>Who gave the money?</th><th>Who set the price?</th><th>Own risk index?</th></tr></thead>
+          <tbody>
+            <tr><td>USA</td><td>Government plan, $40 billion</td><td>A private insurer</td><td class="none">None</td></tr>
+            <tr><td>Ukraine</td><td>Government backing</td><td>London insurers</td><td class="none">None</td></tr>
+            <tr><td>India</td><td>National pool, $1.5 billion</td><td class="na">—</td><td class="none">None</td></tr>
+            <tr><td>South Korea</td><td class="na">—</td><td>Each insurer on its own</td><td class="none">None</td></tr>
+            <tr><td>Russia</td><td class="na">—</td><td class="na">—</td><td class="none">None</td></tr>
+            <tr><td>Arab countries</td><td class="na">—</td><td class="na">—</td><td class="none">None</td></tr>
+          </tbody>
+        </table>
+        <p class="src" style="margin-top:8px">— not found in the sources I used</p>
+      </div>
+      <div class="col" style="flex:1;gap:18px">
+        <div class="card a" style="--d:400;padding:18px 22px"><h4>Money added (billions of dollars)</h4>
+          <div class="hb" style="grid-template-columns:90px 1fr 80px;margin-top:12px"><span class="l">USA</span><div class="bar"><i style="--w:100%"></i></div><span class="v">$40B</span></div>
+          <div class="hb" style="grid-template-columns:90px 1fr 80px"><span class="l">India</span><div class="bar"><i style="--w:3.75%;--d:200"></i></div><span class="v">$1.5B</span></div>
+        </div>
+        <div class="card a" style="--d:600;padding:18px 22px"><h4>South Korea: price rise when each insurer judged alone</h4>
+          <div style="position:relative;height:46px;margin-top:16px;background:rgba(20,90,147,.1);border-radius:12px">
+            <div style="position:absolute;left:20%;width:80%;top:0;bottom:0;border-radius:12px;background:linear-gradient(90deg,#e9a79f,var(--red))"></div>
+          </div>
+          <div class="row" style="justify-content:space-between;margin-top:6px"><span class="src">0%</span><span class="src" style="margin-left:12%">+200%</span><span class="src" style="font-weight:800;color:var(--red)">+1,000%</span></div>
         </div>
       </div>
-      <div class="card a inv" style="--d:500;flex:1;background:var(--ocean);border:0;display:flex;flex-direction:column;justify-content:center">
-        <h3 style="font-size:40px;line-height:1.15">Every country added money.</h3>
-      </div>
     </div>
-  </div>
-</section>
-
-<!-- 13 THE GAP -->
-<section class="slide">
-  <aside class="notes">But there is one thing nobody did. No country built its own way to measure risk. Money and control are two different things.</aside>
-  <h2 class="t a">The gap</h2>
-  <div class="body">
-    <p class="a" style="--d:100;font-size:22px;margin-bottom:16px">But there is one thing nobody did. <b style="color:var(--ink)">Own way to measure risk?</b></p>
-    <div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;height:300px">
-      <div class="card col" data-c="0" style="gap:6px;justify-content:center"><h3 class="a" style="--d:400">USA</h3><p class="a red" style="--d:450;font-size:22px;font-weight:800">✘ None</p></div>
-      <div class="card col" data-c="1" style="gap:6px;justify-content:center"><h3 class="a" style="--d:500">Ukraine</h3><p class="a red" style="--d:550;font-size:22px;font-weight:800">✘ None</p></div>
-      <div class="card col" data-c="2" style="gap:6px;justify-content:center"><h3 class="a" style="--d:600">India</h3><p class="a red" style="--d:650;font-size:22px;font-weight:800">✘ None</p></div>
-      <div class="card col" data-c="3" style="gap:6px;justify-content:center"><h3 class="a" style="--d:700">South Korea</h3><p class="a red" style="--d:750;font-size:22px;font-weight:800">✘ None</p></div>
-      <div class="card col" data-c="4" style="gap:6px;justify-content:center"><h3 class="a" style="--d:800">Russia</h3><p class="a red" style="--d:850;font-size:22px;font-weight:800">✘ None</p></div>
-      <div class="card col" data-c="5" style="gap:6px;justify-content:center"><h3 class="a" style="--d:900">Arab countries</h3><p class="a red" style="--d:950;font-size:22px;font-weight:800">✘ None</p></div>
-    </div>
-    <div class="a" style="--d:1200;margin-top:22px;padding:18px 26px;border-radius:18px;background:var(--ocean);color:#fff;font-size:28px;font-weight:800">No country built its own way to measure risk. Money and control are two different things.</div>
+    <div class="a" style="--d:900;margin-top:22px;padding:16px 24px;border-radius:18px;background:var(--ocean);color:#fff;font-size:26px;font-weight:800">Every country added money. None built its own way to measure risk. Money and control are two different things.</div>
   </div>
 </section>
 
 <!-- 14 SAUDI RISK INDEX + DIKW -->
 <section class="slide">
-  <aside class="notes">So this is the main idea of my research: a Saudi risk index. It uses data we already have, from our ports, ship tracking, satellites and shipping companies. It gives every sea route a risk score, with the reasons open for everyone to see. Look at the pyramid. Data becomes information. Information becomes knowledge. And knowledge lets us decide. Today, we pay for London's decision, but we cannot see its information. The index works next to the London list, not against it. The goal is not cheaper prices. The goal is stable prices and decisions based on evidence.</aside>
   <h2 class="t a">The way forward: a Saudi risk index</h2>
   <div class="body">
     <div class="abs col" style="left:0;top:0;width:700px;gap:12px">
-      <div class="card a" style="--d:200;padding:16px 20px"><h4>Data we already have</h4>
-        <div class="row" style="flex-wrap:wrap;gap:8px;margin-top:10px"><span class="pill">Our ports</span><span class="pill">Ship tracking</span><span class="pill">Satellites</span><span class="pill">Shipping companies</span></div></div>
+      <div class="card a" style="--d:200;padding:16px 20px"><h4>Saudi data that already exists</h4>
+        <div class="row" style="flex-wrap:wrap;gap:8px;margin-top:10px"><span class="pill">Ports authority</span><span class="pill">Transport authority</span><span class="pill">Saudi shipping companies</span><span class="pill">Ship tracking</span><span class="pill">Satellites</span></div></div>
       <svg class="a" style="--d:300;width:40px;height:30px;align-self:center" viewBox="0 0 40 30"><path d="M20 2v24M10 16l10 10 10-10" stroke="#2C82BD" stroke-width="3" fill="none" stroke-linecap="round"/></svg>
-      <div class="card a inv" style="--d:400;padding:16px 20px;background:var(--ocean);border:0"><h3>Saudi Risk Index</h3><p>A risk score for every sea route, with the reasons open for everyone to see.</p></div>
-      <div class="row a" style="--d:800;gap:12px;margin-top:10px">
-        <div class="tint f1" style="padding:14px 16px"><p style="color:var(--ink);font-weight:700;font-size:18px">Works next to the London list, not against it.</p></div>
-        <div class="tint f1" style="padding:14px 16px"><p style="color:var(--ink);font-weight:700;font-size:18px">Goal: not cheaper prices, but stable prices and decisions based on evidence.</p></div>
+      <div class="card a inv" style="--d:400;padding:16px 20px;background:var(--ocean);border:0"><h3>Saudi Risk Index</h3><p>Risk for each route, with the reasons open for everyone to see. Run by a Saudi organization.</p></div>
+      <svg class="a" style="--d:500;width:40px;height:30px;align-self:center" viewBox="0 0 40 30"><path d="M20 2v24M10 16l10 10 10-10" stroke="#2C82BD" stroke-width="3" fill="none" stroke-linecap="round"/></svg>
+      <div class="card a" style="--d:600;padding:16px 20px"><h4>Users</h4><div class="row" style="gap:8px;margin-top:8px"><span class="pill">Shippers</span><span class="pill">Insurers</span><span class="pill">The Saudi pool</span></div></div>
+      <div class="row a" style="--d:800;gap:12px">
+        <div class="tint f1" style="padding:12px 16px"><p style="color:var(--ink);font-weight:700;font-size:17px">Works next to the London list, not against it. It does not set prices.</p></div>
+        <div class="tint f1" style="padding:12px 16px"><p style="color:var(--ink);font-weight:700;font-size:17px">Goal: stable prices and decisions based on evidence.</p></div>
       </div>
     </div>
     <div class="abs" style="left:740px;top:0;width:680px;height:560px">
       <p class="a lbl" style="--d:300;text-align:center">From data to decision: the DIKW pyramid</p>
       <div class="pyr" style="height:450px;margin-top:6px">
         <div class="lay" style="--d:1500;--k:42%;top:0;width:620px;height:112px;background:#0B2545;justify-content:flex-end;padding-bottom:10px"><b>Wisdom</b></div>
-        <div class="lay" style="--d:1100;--k:14%;top:114px;width:620px;height:112px;background:var(--ocean)"><b>Knowledge</b><span>why a route is risky</span></div>
+        <div class="lay" style="--d:1100;--k:14%;top:114px;width:620px;height:112px;background:var(--ocean)"><b>Knowledge</b><span>why a route is risky, and how it changes</span></div>
         <div class="lay" style="--d:700;--k:9.5%;top:228px;width:620px;height:112px;background:var(--sea)"><b>Information</b><span>a risk score for each route</span></div>
-        <div class="lay" style="--d:300;--k:6%;top:342px;width:620px;height:112px;background:#7fb8e0;color:var(--ink)"><b>Data</b><span>ports, ship tracking, satellites, shipping companies</span></div>
+        <div class="lay" style="--d:300;--k:6%;top:342px;width:620px;height:112px;background:#7fb8e0;color:var(--ink)"><b>Data</b><span>port records, ship tracking, satellites, company reports</span></div>
       </div>
-      <p class="a" style="--d:1700;text-align:center;margin-top:8px;font-size:17px"><b style="color:var(--ink)">Wisdom:</b> knowledge lets us decide</p>
+      <p class="a" style="--d:1700;text-align:center;margin-top:8px;font-size:17px"><b style="color:var(--ink)">Wisdom:</b> choose the route, the price, the policy</p>
+      <p class="a" style="--d:1900;text-align:center;margin-top:6px;font-size:21px;font-weight:800;color:var(--ink)">Whoever holds the information can make the decision.</p>
     </div>
-    <p class="abs a" style="--d:1900;left:0;top:470px;width:700px;font-size:24px;font-weight:800;color:var(--ink);line-height:1.3">Today, we pay for London's decision, but we cannot see its information.</p>
   </div>
 </section>
 
 <!-- 15 MARSAH -->
 <section class="slide">
-  <aside class="notes">And I didn't want to only talk about it. So I built it. [open the demo] This is Marsah, which means anchor. I choose a port and my cargo, and it shows the routes and their risk. [click an area] When I click an area, I can see why it is risky. That is exactly what the London list hides. And here are the Saudi insurers, and which ones are in the national pool.</aside>
   <div class="abs a" style="--d:200;left:0;right:0;top:110px;text-align:center">
     <div style="width:130px;height:130px;margin:0 auto;border-radius:50%;background:var(--ocean);display:grid;place-items:center;box-shadow:0 20px 40px -20px rgba(20,90,147,.7)"><svg viewBox="0 0 24 24" style="width:74px;height:74px;stroke:#fff;fill:none;stroke-width:2;stroke-linecap:round"><circle cx="12" cy="5" r="2"/><path d="M12 7v14M5 12H3a9 9 0 0 0 18 0h-2M8 11h8"/></svg></div>
     <h1 style="font-size:96px;font-weight:800;letter-spacing:-.04em;margin-top:18px;line-height:1">Marsah</h1>
     <p style="font-size:34px;color:var(--ocean);font-weight:700;margin-top:4px" lang="ar">مرساة · anchor</p>
-    <p style="margin-top:10px">I didn't want to only talk about it. So I built it.</p>
+    <p style="margin-top:10px">A working prototype. The numbers are examples.</p>
   </div>
   <div class="abs row a" style="--d:600;left:200px;right:200px;top:520px;justify-content:center;gap:12px;flex-wrap:wrap">
-    <span class="pill">Choose a port and cargo</span><span class="pill">See the routes and their risk</span><span class="pill">Click an area: see why</span><span class="pill">Saudi insurers and the pool</span>
+    <span class="pill">Search routes from any port</span><span class="pill">Risk map, with the reasons</span><span class="pill">Saudi insurers and the pool</span><span class="pill">Method: no black box</span>
   </div>
   <div class="abs a" style="--d:800;left:0;right:0;top:600px;text-align:center"><a class="btn" href="https://claude.ai/artifact/RQuqpCbmcqStEcUBEsHWLt" target="_blank" rel="noopener">Live demo →</a></div>
 </section>
 
 <!-- 16 CHALLENGES -->
 <section class="slide">
-  <aside class="notes">This will not be easy. London has a long history, and we start with none. We need data, strong ports, and foreign reinsurance for big losses. And people must know the index exists.</aside>
-  <h2 class="t a">This will not be easy</h2>
+  <h2 class="t a">Challenges</h2>
   <div class="body">
-    <div style="display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:18px;height:330px;margin-top:20px">
-      <div class="card col" data-c="0" style="gap:8px"><div class="num a" style="--d:400">1</div><h3 class="a" style="--d:450">A long history</h3><p class="a" style="--d:500">London has one. We start with none.</p></div>
-      <div class="card col" data-c="1" style="gap:8px"><div class="num a" style="--d:550">2</div><h3 class="a" style="--d:600">Data</h3><p class="a" style="--d:650">We need to build the database.</p></div>
-      <div class="card col" data-c="2" style="gap:8px"><div class="num a" style="--d:700">3</div><h3 class="a" style="--d:750">Strong ports</h3><p class="a" style="--d:800">Trust depends on how well our ports work.</p></div>
-      <div class="card col" data-c="3" style="gap:8px"><div class="num a" style="--d:850">4</div><h3 class="a" style="--d:900">Big losses</h3><p class="a" style="--d:950">We still need foreign reinsurance.</p></div>
-      <div class="card col" data-c="4" style="gap:8px"><div class="num a" style="--d:1000">5</div><h3 class="a" style="--d:1050">Awareness</h3><p class="a" style="--d:1100">People must know the index exists.</p></div>
+    <div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;height:520px">
+      <div class="card col" data-c="0" style="gap:8px"><div class="num a" style="--d:400">1</div><h3 class="a" style="--d:450">Old, trusted list</h3><p class="a" style="--d:500">London has history. A new index starts with none.</p></div>
+      <div class="card col" data-c="1" style="gap:8px"><div class="num a" style="--d:550">2</div><h3 class="a" style="--d:600">Trust depends on logistics</h3><p class="a" style="--d:650">People will judge us by how well our ports and customs work.</p></div>
+      <div class="card col" data-c="2" style="gap:8px"><div class="num a" style="--d:700">3</div><h3 class="a" style="--d:750">Data</h3><p class="a" style="--d:800">There is no ready database yet.</p></div>
+      <div class="card col" data-c="3" style="gap:8px"><div class="num a" style="--d:850">4</div><h3 class="a" style="--d:900">Big losses</h3><p class="a" style="--d:950">Still need foreign reinsurance. An index does not create money.</p></div>
+      <div class="card col" data-c="4" style="gap:8px"><div class="num a" style="--d:1000">5</div><h3 class="a" style="--d:1050">Shared waters</h3><p class="a" style="--d:1100">The sea is shared with our neighbours.</p></div>
+      <div class="card col" data-c="5" style="gap:8px"><div class="num a" style="--d:1150">6</div><h3 class="a" style="--d:1200">Awareness</h3><p class="a" style="--d:1250">If people don't know the index exists, they won't use it.</p></div>
     </div>
   </div>
 </section>
 
 <!-- 17 PLAN -->
 <section class="slide">
-  <aside class="notes">So the plan takes 15 years. Years one to three: build the database and test it on one route with the pool. Years four to eight: make logistics stronger. Years nine to fifteen: work with our neighbours. And at the end, Saudi insurers use the index themselves. And we start strong. When Hormuz closed in March, Saudi ports became the backup for the whole Gulf.</aside>
   <h2 class="t a">The plan: 15 years</h2>
   <div class="body">
-    <div class="card a" style="--d:200;padding:16px 24px 40px">
+    <div class="row a" style="--d:150;gap:16px;height:96px">
+      <div class="tint" style="flex:2;padding:12px 20px"><p style="color:var(--ink);font-size:18px"><b>March 2026:</b> the Strait of Hormuz closed. Saudi Red Sea ports became the backup for Gulf trade; cargo landed in Jeddah or Yanbu and crossed the country by land. Even Kuwait depended on it.</p></div>
+    </div>
+    <div class="card a" style="--d:300;margin-top:16px;padding:16px 24px 40px">
       <div class="yrs"><span></span><div class="sc" id="yrScale"></div></div>
       <div class="gantt" id="gantt">
-        <div class="gr"><div class="l">Learn the risk<span>build the database, test it on one route with the pool</span></div><div class="track"><div class="gb" style="--c:var(--sea);--d:0;left:0;width:20%">Years 1–3</div></div></div>
-        <div class="gr"><div class="l">Make logistics stronger</div><div class="track"><div class="gb" style="--c:var(--ocean);--d:250;left:20%;width:33.33%">Years 4–8</div></div></div>
-        <div class="gr"><div class="l">Work with our neighbours</div><div class="track"><div class="gb" style="--c:#0B2545;--d:500;left:53.33%;width:46.67%">Years 9–15</div></div></div>
-        <div class="gr"><div class="l">Saudi insurers use the index<span>themselves, at the end</span></div><div class="track"><div class="gb" style="--c:var(--sand);--d:750;left:73.33%;width:26.67%">Years 12–15</div></div></div>
+        <div class="gr"><div class="l">Learn the risk<span>build the database, test one route with the pool</span></div><div class="track"><div class="gb" style="--c:var(--sea);--d:0;left:0;width:20%">Years 1–3</div></div></div>
+        <div class="gr"><div class="l">Make logistics stronger<span>railways, faster Gulf customs, crew services</span></div><div class="track"><div class="gb" style="--c:var(--ocean);--d:250;left:20%;width:33.33%">Years 4–8</div></div></div>
+        <div class="gr"><div class="l">Work with neighbours<span>backup ports both ways, shared routes</span></div><div class="track"><div class="gb" style="--c:#0B2545;--d:500;left:53.33%;width:46.67%">Years 9–15</div></div></div>
+        <div class="gr"><div class="l">Give the index to Saudi insurers<span>price safer routes, show evidence to reinsurers</span></div><div class="track"><div class="gb" style="--c:var(--sand);--d:750;left:73.33%;width:26.67%">Years 12–15</div></div></div>
         <div id="revs"></div>
       </div>
-    </div>
-    <div class="row a" style="--d:1100;margin-top:22px;gap:18px;align-items:center;padding:16px 24px;border-radius:18px;background:var(--sky)">
-      <span class="num" style="background:#1f8a5b">✓</span>
-      <p style="color:var(--ink);font-size:21px"><b>We start strong.</b> When Hormuz closed in March 2026, Saudi ports became the backup for the whole Gulf.</p>
     </div>
   </div>
 </section>
 
 <!-- 18 WHO BENEFITS -->
 <section class="slide">
-  <aside class="notes">Shippers get stable prices. Saudi insurers get knowledge. And Saudi Arabia gets a stronger voice when the rules are set. Information is power.</aside>
   <h2 class="t a">Who benefits</h2>
   <div class="body">
-    <div class="row" style="height:300px;margin-top:10px">
-      <div class="card f1 col" data-c="0" style="gap:10px"><div class="ico a" style="--d:400"><svg viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="12" rx="1"/><path d="M7 7v12M11 7v12M15 7v12"/></svg></div><h3 class="a" style="--d:450">Shippers</h3><p class="a" style="--d:500">Stable prices</p></div>
-      <div class="card f1 col" data-c="1" style="gap:10px"><div class="ico a" style="--d:550"><svg viewBox="0 0 24 24"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7z"/></svg></div><h3 class="a" style="--d:600">Saudi insurers</h3><p class="a" style="--d:650">Knowledge</p></div>
-      <div class="card f1 col inv" data-c="2" data-cm="card dark" style="gap:10px"><div class="ico a" style="--d:700"><svg viewBox="0 0 24 24"><path d="M4 20V10l8-6 8 6v10z"/><path d="M10 20v-6h4v6"/></svg></div><h3 class="a" style="--d:750">Saudi Arabia</h3><p class="a" style="--d:800">A stronger voice when the rules are set</p></div>
+    <div class="row" style="height:300px">
+      <div class="card f1 col" data-c="0" style="gap:10px"><div class="ico a" style="--d:400"><svg viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="12" rx="1"/><path d="M7 7v12M11 7v12M15 7v12"/></svg></div><h3 class="a" style="--d:450">Shippers</h3><p class="a" style="--d:500">Stable prices and local information</p></div>
+      <div class="card f1 col" data-c="1" style="gap:10px"><div class="ico a" style="--d:550"><svg viewBox="0 0 24 24"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7z"/></svg></div><h3 class="a" style="--d:600">Saudi insurers</h3><p class="a" style="--d:650">Knowledge of marine risk and a bigger role</p></div>
+      <div class="card f1 col inv" data-c="2" data-cm="card dark" style="gap:10px"><div class="ico a" style="--d:700"><svg viewBox="0 0 24 24"><path d="M4 20V10l8-6 8 6v10z"/><path d="M10 20v-6h4v6"/></svg></div><h3 class="a" style="--d:750">Saudi Arabia</h3><p class="a" style="--d:800">A stronger logistics hub, and a stronger voice when the rules are set</p></div>
+      <div class="card f1 col" data-c="3" style="gap:10px"><div class="ico a" style="--d:850"><svg viewBox="0 0 24 24"><circle cx="8" cy="12" r="5"/><circle cx="16" cy="12" r="5"/></svg></div><h3 class="a" style="--d:900">Neighbours</h3><p class="a" style="--d:950">One clear view of risk on shared routes</p></div>
     </div>
-    <div class="row a" style="--d:1100;margin-top:30px;gap:20px;align-items:center;padding:18px 26px;border-radius:22px;background:#0B2545">
+    <div class="row a" style="--d:1050;margin-top:20px;gap:12px;flex-wrap:wrap"><span class="pill">Vision 2030</span><span class="pill">Insurance Authority goal: keep more insurance in the Kingdom</span><span class="pill">Takaful: many share the risk, so the few who lose are protected</span></div>
+    <div class="row a" style="--d:1250;margin-top:22px;gap:20px;align-items:center;padding:18px 26px;border-radius:22px;background:#0B2545">
       <svg viewBox="0 0 80 70" style="width:80px;height:70px;flex:none"><path d="M40 2L52 20H28Z" fill="#fff"/><path d="M27 22H53L62 36H18Z" fill="#7fb8e0"/><path d="M17 38H63L72 52H8Z" fill="#2C82BD"/><path d="M7 54H73L80 68H0Z" fill="#145A93"/></svg>
-      <p style="color:#fff;font-size:40px;font-weight:800;line-height:1.2">Information is power.</p>
+      <p style="color:#fff;font-size:32px;font-weight:800;line-height:1.2">Information is power. <span style="color:#f3c97e">And power is the ability to decide.</span></p>
     </div>
   </div>
 </section>
 
 <!-- 19 CONCLUSION -->
 <section class="slide dark" data-night="1">
-  <aside class="notes">So, my findings. Prices went up because of a list, not because of oil or costs. That list is made in London, and its method is hidden. Saudi ships paid more, companies changed routes, and our ports paid the price. And the pool gives money, not information. Remember the black ship. It had to hide to be safe. A country that carries the cargo of a region should be able to say what that cargo risks.</aside>
   <h2 class="t a">Conclusion</h2>
   <div class="abs col" style="left:90px;top:170px;width:760px;gap:12px">
-    <div class="glass a row" style="--d:200;gap:16px;align-items:center;padding:14px 20px"><span class="num" style="background:var(--sand)">1</span><p style="color:#fff;font-size:21px;font-weight:700">Prices went up because of a list, not because of oil or costs.</p></div>
-    <div class="glass a row" style="--d:350;gap:16px;align-items:center;padding:14px 20px"><span class="num" style="background:var(--sand)">2</span><p style="color:#fff;font-size:21px;font-weight:700">That list is made in London, and its method is hidden.</p></div>
-    <div class="glass a row" style="--d:500;gap:16px;align-items:center;padding:14px 20px"><span class="num" style="background:var(--sand)">3</span><p style="color:#fff;font-size:21px;font-weight:700">Saudi ships paid more, companies changed routes, and our ports paid the price.</p></div>
-    <div class="glass a row" style="--d:650;gap:16px;align-items:center;padding:14px 20px"><span class="num" style="background:var(--sand)">4</span><p style="color:#fff;font-size:21px;font-weight:700">The pool gives money, not information.</p></div>
+    <div class="glass a row" style="--d:200;gap:16px;align-items:center;padding:14px 20px"><span class="num" style="background:var(--sand)">1</span><p style="color:#fff;font-size:21px;font-weight:700">The price followed the Saudi link.</p></div>
+    <div class="glass a row" style="--d:350;gap:16px;align-items:center;padding:14px 20px"><span class="num" style="background:var(--sand)">2</span><p style="color:#fff;font-size:21px;font-weight:700">The risk map is drawn in London, and its method is hidden.</p></div>
+    <div class="glass a row" style="--d:500;gap:16px;align-items:center;padding:14px 20px"><span class="num" style="background:var(--sand)">3</span><p style="color:#fff;font-size:21px;font-weight:700">Companies changed routes, and that costs our ports.</p></div>
+    <div class="glass a row" style="--d:650;gap:16px;align-items:center;padding:14px 20px"><span class="num" style="background:var(--sand)">4</span><p style="color:#fff;font-size:21px;font-weight:700">The pool gives money, not information. No country I studied has its own risk index.</p></div>
+    <div class="row a" style="--d:850;gap:12px;margin-top:4px">
+      <div class="glass f1" style="padding:12px 18px"><p style="font-size:16px"><b style="color:#fff">Limits:</b> five interviews, prices from news sources, the pool is very new. Next: test the index on one route.</p></div>
+    </div>
   </div>
-  <p class="abs a" style="--d:900;left:90px;top:580px;width:780px;font-size:21px;font-weight:700;color:#f3c97e">Remember the black ship. It had to hide to be safe.</p>
-  <p class="abs a" style="--d:1100;left:90px;top:640px;width:780px;font-size:27px;font-weight:800;color:#fff;line-height:1.25">A country that carries the cargo of a region should be able to say what that cargo risks.</p>
+  <p class="abs a" style="--d:1100;left:90px;top:650px;width:780px;font-size:27px;font-weight:800;color:#fff;line-height:1.25">A country that carries the cargo of a region should be able to say what that cargo risks.</p>
 </section>
 
 <!-- 20 QUESTIONS -->
 <section class="slide">
-  <aside class="notes">Thank you. I am happy to take your questions.</aside>
   <h1 class="abs a" style="--d:100;left:90px;top:130px;font-size:96px;font-weight:800;letter-spacing:-.04em">Thank you</h1>
   <p class="abs a" style="--d:300;left:90px;top:250px;font-size:44px;font-weight:800;color:var(--ocean)">Questions?</p>
 </section>
@@ -639,13 +673,11 @@ body.shownotes #notesPanel{display:block}
 
 <div id="rot">Turn your phone sideways for the best view</div>
 <div id="note"></div>
-<div id="notesPanel" aria-live="polite"></div>
 <nav id="ui" aria-label="Navigation">
   <button id="prev" aria-label="Previous">‹ Back</button>
   <button id="next" aria-label="Next">Next ›</button>
   <span id="count">1 / 20</span>
   <div id="bar"><i></i></div>
-  <button id="notesBtn" aria-pressed="false">Notes</button>
   <button id="edit" aria-pressed="false">Edit text</button>
   <button id="copy">Copy page</button>
   <button id="full" aria-label="Full screen">⛶</button>
@@ -655,7 +687,7 @@ body.shownotes #notesPanel{display:block}
 {
 const stage=document.getElementById('stage');
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
-const KEY='marsah-war-risk-deck-v2';
+const KEY='marsah-war-risk-deck-v1';
 
 /* ship drawing (drawn facing left, shown flipped) */
 const HERO=[1,2,4,6,7,9];
@@ -699,16 +731,16 @@ const SL=[
  {ship:[820,700],waves:200,radar:[1080,-120,560],black:1,night:1},
  {ship:[800,720],waves:180,radar:[1020,60,480]},
  {ship:[90,300],waves:90,radar:R0},
+ {ship:[260,300],waves:90,radar:R0},
  {ship:[1180,300],waves:90,radar:R0},
  {ship:[620,300],waves:90,radar:R0},
- {ship:[300,300],waves:90,radar:R0},
  {ship:[800,300],waves:90,radar:[900,120,640],r1:R0},
  {ship:[980,300],waves:90,radar:R0},
  {ship:[1160,300],waves:90,radar:R0},
+ {ship:[1240,300],waves:90,radar:R0},
  {ship:[1750,300],waves:90,radar:R0},
  {ship:[-420,300],waves:90,radar:R0,jump:1},
  {ship:[1240,300],waves:90,radar:R0},
- {ship:[1250,300],waves:90,radar:R0},
  {ship:[1250,300],waves:90,radar:R0},
  {ship:[1100,420],waves:160,radar:[90,90,420],anchor:1},
  {ship:[1240,300],waves:90,radar:R0},
@@ -750,18 +782,16 @@ function go(i,instant,atEnd){
   cur=i;setTimeout(()=>{if(cur===i)slides.forEach((s,k)=>{if(k!==i)s.classList.remove('out')})},650);
   $('#count').textContent=`${i+1} / ${N}`;$('#bar i').style.width=(100*(i+1)/N)+'%';
   try{history.replaceState(null,'','#s'+(i+1))}catch(e){}
-  const nt=slides[i].querySelector('.notes');$('#notesPanel').textContent=nt?nt.textContent:'';
 }
 function next(){if(step<maxStep(cur)){step++;applySteps(cur);layout(cur)}else go(cur+1)}
 function prev(){if(step>0){step--;applySteps(cur);layout(cur)}else go(cur-1,false,true)}
-function toggleNotes(){const on=document.body.classList.toggle('shownotes');$('#notesBtn').setAttribute('aria-pressed',on)}
 function fit(){const k=Math.min(innerWidth/1600,(innerHeight-64)/900);stage.style.transform=`translate(-50%,calc(-50% - 26px)) scale(${k})`}
 addEventListener('resize',fit);fit();
-$('#next').onclick=next;$('#notesBtn').onclick=toggleNotes;$('#prev').onclick=prev;
+$('#next').onclick=next;$('#prev').onclick=prev;
 addEventListener('keydown',e=>{if(editing&&document.activeElement?.isContentEditable)return;
   if(['ArrowRight','ArrowDown','PageDown',' ','Enter'].includes(e.key)){e.preventDefault();next()}
   else if(['ArrowLeft','ArrowUp','PageUp'].includes(e.key)){e.preventDefault();prev()}
-  else if(e.key==='n'||e.key==='N')toggleNotes();else if(e.key==='Home')go(0);else if(e.key==='End')go(N-1)});
+  else if(e.key==='Home')go(0);else if(e.key==='End')go(N-1)});
 $('#view').addEventListener('click',e=>{if(editing||e.target.closest('a'))return;e.clientX<innerWidth/4?prev():next()});
 let tx=null;$('#view').addEventListener('touchstart',e=>{tx=e.touches[0].clientX},{passive:true});
 $('#view').addEventListener('touchend',e=>{if(tx==null||editing)return;const dx=e.changedTouches[0].clientX-tx;if(Math.abs(dx)>40){dx<0?next():prev()}tx=null});
